@@ -1,0 +1,2959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GLOBAL MEDITACH PVT. LTD. – Modular Operation Theater &amp; Healthcare Engineering Solutions</title>
+  <meta name="description" content="GLOBAL MEDITACH PVT. LTD. is a Kolkata-based healthcare engineering company specializing in Modular Operation Theaters, ICU, NICU, Cath Lab, IVF Lab, HVAC, Laminar Air Flow, and Medical Gas Pipeline Systems (MGPS).">
+  <meta name="keywords" content="Modular Operation Theater Kolkata, Hospital Infrastructure India, Modular ICU NICU, Cath Lab Hybrid OT, IVF Embryology Lab, Medical Gas Pipeline System MGPS, Laminar Air Flow HVAC, Clean Room Healthcare Engineering">
+  <link rel="icon" href="/images/logo.webp">
+  <style>
+/* ==========================================================================
+   GLOBAL MEDITACH PVT. LTD. — Navy, White & Subtle Medical Green Liquid Glass
+   Static Pure-CSS Canvas | Scroll-Float Motion | Hover Glow | Eye-Comfort UI
+   ========================================================================== */
+
+:root {
+  /* Eye-Comfort Clinical Corporate Palette (Navy Blue + Mist White + Subtle Green) */
+  --bg-base: #e2eaf2;
+  --bg-deep: #d5e1ec;
+  --bg-mint: #ddece7;
+
+  --navy-950: #0b1f38;          /* Deep Corporate Navy (primary ink) */
+  --navy-800: #13345c;          /* Brand Navy */
+  --navy-700: #1d4a7d;          /* Interactive Navy */
+  --ink-secondary: #39506a;     /* Low-strain body ink */
+  --ink-muted: #5a7088;         /* Subtle labels & captions */
+
+  --green-deep: #0e7a5f;        /* Subtle Medical Emerald */
+  --green-accent: #169c7a;      /* Cleanroom Green Accent */
+  --green-glow: #38d39f;        /* Soft Luminous Hover Glow */
+  --whatsapp-green: #189e57;
+  --whatsapp-deep: #127d44;
+
+  --status-success-ink: #0d6850;
+  --status-success-bg: rgba(22, 156, 122, 0.14);
+  --status-error-ink: #a63244;
+  --status-error-bg: rgba(196, 58, 80, 0.13);
+
+  /* Liquid Glass Surface Tokens */
+  --glass-bg: linear-gradient(
+    135deg,
+    rgba(253, 255, 255, 0.76) 0%,
+    rgba(243, 248, 253, 0.54) 52%,
+    rgba(232, 245, 242, 0.60) 100%
+  );
+  --glass-bg-strong: linear-gradient(
+    135deg,
+    rgba(254, 255, 255, 0.88) 0%,
+    rgba(242, 248, 253, 0.74) 100%
+  );
+  --glass-bg-hover: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.90) 0%,
+    rgba(240, 249, 253, 0.72) 55%,
+    rgba(227, 247, 241, 0.76) 100%
+  );
+  --glass-border: rgba(255, 255, 255, 0.82);
+  --glass-blur: blur(22px) saturate(165%);
+
+  /* Depth & Hover Glow Shadows */
+  --shadow-glass:
+    0 12px 32px -12px rgba(11, 31, 56, 0.14),
+    0 4px 12px -4px rgba(11, 31, 56, 0.07),
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.96),
+    inset 0 -1px 1px rgba(19, 52, 92, 0.07);
+
+  --shadow-hover-glow:
+    0 20px 44px -12px rgba(19, 52, 92, 0.22),
+    0 0 28px rgba(56, 211, 159, 0.24),
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.98),
+    inset 0 0 16px rgba(56, 211, 159, 0.09);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --ease-liquid: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ==========================================================================
+   Reset & Base Typography
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  color: var(--navy-950);
+  background-color: var(--bg-base);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* ==========================================================================
+   Static Pure-CSS Atmospheric Background (Zero Images, Fixed on Scroll)
+   ========================================================================== */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -2;
+}
+
+/* Layer 1: Multi-tone Navy Mist + Subtle Clinical Emerald Aurora Mesh */
+body::before {
+  background:
+    radial-gradient(circle at 12% 14%, rgba(29, 74, 125, 0.18) 0%, rgba(29, 74, 125, 0) 44%),
+    radial-gradient(circle at 88% 16%, rgba(22, 156, 122, 0.17) 0%, rgba(22, 156, 122, 0) 44%),
+    radial-gradient(circle at 78% 84%, rgba(56, 211, 159, 0.16) 0%, rgba(56, 211, 159, 0) 46%),
+    radial-gradient(circle at 16% 82%, rgba(19, 52, 92, 0.15) 0%, rgba(19, 52, 92, 0) 48%),
+    radial-gradient(circle at 50% 48%, rgba(250, 253, 255, 0.72) 0%, rgba(226, 234, 242, 0) 64%),
+    linear-gradient(155deg, #d7e3ef 0%, #e7eff6 48%, #dbece7 100%);
+}
+
+/* Layer 2: Precision Engineering Micro-Dot Grid & Soft Specular Sheen */
+body::after {
+  z-index: -1;
+  background-image:
+    radial-gradient(rgba(19, 52, 92, 0.085) 1px, transparent 1px),
+    linear-gradient(125deg, rgba(255, 255, 255, 0.30) 0%, transparent 45%, rgba(22, 156, 122, 0.05) 100%);
+  background-size: 28px 28px, 100% 100%;
+}
+
+/* Typography */
+h1, h2, h3, h4 {
+  margin-top: 0;
+  color: var(--navy-950);
+  letter-spacing: -0.02em;
+  line-height: 1.24;
+}
+
+h1 {
+  font-size: clamp(1.85rem, 3.1vw, 2.6rem);
+  font-weight: 780;
+  margin-bottom: 0.8rem;
+}
+
+h2 {
+  font-size: clamp(1.3rem, 2.1vw, 1.7rem);
+  font-weight: 720;
+  margin-bottom: 0.7rem;
+}
+
+h3 {
+  font-size: 1.12rem;
+  font-weight: 680;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin-top: 0;
+  color: var(--ink-secondary);
+}
+
+ul {
+  padding-left: 1.15rem;
+  color: var(--ink-secondary);
+}
+
+ul li {
+  margin-bottom: 0.35rem;
+}
+
+a {
+  color: var(--navy-700);
+  transition: color 0.22s var(--ease-liquid);
+}
+
+a:hover {
+  color: var(--green-deep);
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(19, 52, 92, 0.22), transparent);
+  margin: 1.5rem 0;
+}
+
+address {
+  font-style: normal;
+  color: var(--ink-secondary);
+  margin-bottom: 0.85rem;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+
+.skip-link:focus {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 2000;
+  padding: 0.6rem 1.1rem;
+  background: var(--navy-800);
+  color: #f8fcff;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+}
+
+/* Subtle Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(213, 225, 236, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(19, 52, 92, 0.32);
+  border-radius: var(--radius-pill);
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(14, 122, 95, 0.56);
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+/* ==========================================================================
+   Containers & Page Reveal
+   ========================================================================== */
+.container {
+  width: min(1240px, 93%);
+  margin: 0 auto;
+}
+
+.page-section {
+  padding: 2rem 0 3.75rem;
+  animation: page-reveal 0.45s var(--ease-liquid) both;
+}
+
+@keyframes page-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.section-block {
+  margin-top: 2.15rem;
+}
+
+.section-heading {
+  margin-bottom: 1.25rem;
+}
+
+.section-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--green-deep);
+  margin-bottom: 0.4rem;
+}
+
+.eyebrow-pill {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 680;
+  letter-spacing: 0.03em;
+  color: var(--green-deep);
+  background: rgba(22, 156, 122, 0.12);
+  border: 1px solid rgba(22, 156, 122, 0.32);
+  padding: 0.3rem 0.8rem;
+  border-radius: var(--radius-pill);
+  margin-bottom: 0.9rem;
+}
+
+/* ==========================================================================
+   Sticky Liquid Glass Header & Extracted Logo
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 300;
+  background: linear-gradient(
+    180deg,
+    rgba(250, 253, 255, 0.82) 0%,
+    rgba(238, 245, 251, 0.68) 100%
+  );
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.84);
+  box-shadow:
+    0 8px 28px -10px rgba(11, 31, 56, 0.14),
+    inset 0 -1px 0 rgba(19, 52, 92, 0.10);
+  padding: 0.65rem 0;
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.1rem;
+}
+
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
+  padding: 0.25rem 0.65rem 0.25rem 0.35rem;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.56);
+  border: 1px solid rgba(255, 255, 255, 0.86);
+  box-shadow: inset 0 1px 1px #fff;
+  transition: transform 0.28s var(--ease-liquid), box-shadow 0.28s var(--ease-liquid);
+}
+
+.brand-link:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 18px rgba(56, 211, 159, 0.28), inset 0 1px 1px #fff;
+}
+
+.brand-logo {
+  height: 44px;
+  width: auto;
+  max-width: 110px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2px;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-name {
+  font-weight: 800;
+  font-size: 0.98rem;
+  letter-spacing: -0.01em;
+  color: var(--navy-950);
+}
+
+.brand-sub {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--green-deep);
+  letter-spacing: 0.02em;
+}
+
+.mobile-toggle {
+  display: none;
+  padding: 0.48rem 0.95rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg-strong);
+  color: var(--navy-950);
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem;
+}
+
+.main-nav a {
+  display: inline-block;
+  text-decoration: none;
+  color: var(--ink-secondary);
+  font-size: 0.89rem;
+  font-weight: 580;
+  padding: 0.42rem 0.72rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  transition:
+    transform 0.25s var(--ease-liquid),
+    background-color 0.25s var(--ease-liquid),
+    color 0.25s var(--ease-liquid),
+    box-shadow 0.25s var(--ease-liquid),
+    border-color 0.25s var(--ease-liquid);
+}
+
+.main-nav a:hover {
+  color: var(--navy-950);
+  background: rgba(255, 255, 255, 0.74);
+  border-color: rgba(22, 156, 122, 0.36);
+  transform: translateY(-1px) scale(1.03);
+  box-shadow: 0 4px 14px rgba(19, 52, 92, 0.12), 0 0 12px rgba(56, 211, 159, 0.22);
+}
+
+.main-nav a.active-link {
+  color: #f6fbff;
+  font-weight: 650;
+  background: linear-gradient(135deg, var(--navy-700), var(--navy-800));
+  border-color: rgba(255, 255, 255, 0.35);
+  box-shadow:
+    0 6px 16px -4px rgba(19, 52, 92, 0.42),
+    inset 0 1px 1px rgba(255, 255, 255, 0.35);
+}
+
+.header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* ==========================================================================
+   Hero Showcase & Split Features
+   ========================================================================== */
+.hero-block,
+.cta-banner {
+  position: relative;
+  border-radius: var(--radius-lg);
+  padding: clamp(1.75rem, 3.6vw, 2.85rem);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.80) 0%,
+    rgba(239, 246, 253, 0.58) 52%,
+    rgba(225, 244, 239, 0.64) 100%
+  );
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-glass);
+  overflow: hidden;
+  transition:
+    transform 0.38s var(--ease-liquid),
+    box-shadow 0.38s var(--ease-liquid),
+    border-color 0.38s var(--ease-liquid);
+}
+
+.hero-block::before,
+.cta-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 86% 18%, rgba(56, 211, 159, 0.18), transparent 46%),
+    linear-gradient(120deg, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0) 44%);
+}
+
+.hero-block > *,
+.cta-banner > * {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-block:hover,
+.cta-banner:hover {
+  transform: translateY(-3px) scale(1.008);
+  border-color: rgba(22, 156, 122, 0.48);
+  box-shadow: var(--shadow-hover-glow);
+}
+
+.hero-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr);
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero-copy p {
+  font-size: 1.04rem;
+  margin-bottom: 1.4rem;
+}
+
+.hero-media {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  box-shadow: 0 16px 36px -12px rgba(11, 31, 56, 0.28);
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.hero-media img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  transition: transform 0.55s var(--ease-liquid);
+}
+
+.hero-block:hover .hero-media img {
+  transform: scale(1.03);
+}
+
+.split-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 1.75rem;
+  align-items: center;
+}
+
+.feature-img-wrap {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 10px 26px -10px rgba(11, 31, 56, 0.22);
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.feature-img-wrap img {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  transition: transform 0.5s var(--ease-liquid);
+}
+
+.split-feature:hover .feature-img-wrap img {
+  transform: scale(1.03);
+}
+
+/* ==========================================================================
+   Grids & Lists
+   ========================================================================== */
+.grid-2,
+.grid-3,
+.grid-4 {
+  display: grid;
+  gap: 1.3rem;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grid-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.trust-strip,
+.process-steps,
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* ==========================================================================
+   Liquid Glass Cards, Media Cards & Hover Glow + Micro-Scale
+   ========================================================================== */
+.card,
+.trust-strip li {
+  position: relative;
+  border-radius: var(--radius-md);
+  padding: 1.35rem 1.45rem;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-glass);
+  isolation: isolate;
+  transition:
+    transform 0.34s var(--ease-liquid),
+    box-shadow 0.34s var(--ease-liquid),
+    border-color 0.34s var(--ease-liquid),
+    background 0.34s var(--ease-liquid);
+}
+
+.card::before,
+.trust-strip li::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: -1;
+  background: linear-gradient(
+    115deg,
+    rgba(255, 255, 255, 0.58) 0%,
+    rgba(255, 255, 255, 0.08) 40%,
+    rgba(56, 211, 159, 0.07) 100%
+  );
+  opacity: 0.72;
+  transition: opacity 0.34s var(--ease-liquid);
+}
+
+.trust-strip li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  border-top: 3px solid var(--green-accent);
+}
+
+.trust-strip li strong {
+  color: var(--navy-800);
+  font-size: 1rem;
+}
+
+.trust-strip li span {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
+/* Hover: glow up & scale just a little */
+.card:hover,
+.trust-strip li:hover {
+  transform: translateY(-5px) scale(1.016);
+  background: var(--glass-bg-hover);
+  border-color: rgba(22, 156, 122, 0.50);
+  box-shadow: var(--shadow-hover-glow);
+}
+
+.card:hover::before,
+.trust-strip li:hover::before {
+  opacity: 1;
+}
+
+/* Keep large form cards subtle on hover for comfortable typing */
+.quote-layout > .card:hover,
+#page-contact .card:hover {
+  transform: translateY(-2px) scale(1.005);
+}
+
+/* Media / Product / Gallery Cards */
+.media-card,
+.gallery-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.card-img-wrap {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  background: rgba(246, 250, 253, 0.85);
+  aspect-ratio: 16 / 10;
+  margin-bottom: 0.25rem;
+}
+
+.card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s var(--ease-liquid);
+}
+
+.card:hover .card-img-wrap img {
+  transform: scale(1.045);
+}
+
+.product-card .spec-preview {
+  margin: 0.15rem 0 0.35rem;
+  padding-left: 1.05rem;
+}
+
+.card-footer-actions {
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.gallery-card {
+  cursor: pointer;
+}
+
+.gallery-card:focus-visible {
+  outline: 3px solid var(--green-accent);
+  outline-offset: 2px;
+}
+
+/* Process Step Numbers */
+.step-num {
+  display: inline-grid;
+  place-items: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 50%;
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #f6fbff;
+  background: linear-gradient(135deg, var(--navy-700), var(--green-deep));
+  box-shadow: 0 6px 14px -4px rgba(19, 52, 92, 0.38);
+  margin-bottom: 0.75rem;
+}
+
+/* Badges & Notices */
+.status-badge {
+  display: inline-block;
+  align-self: flex-start;
+  border-radius: var(--radius-pill);
+  padding: 0.22rem 0.7rem;
+  font-size: 0.76rem;
+  font-weight: 680;
+  color: var(--green-deep);
+  background: rgba(22, 156, 122, 0.12);
+  border: 1px solid rgba(22, 156, 122, 0.30);
+}
+
+.notice-box {
+  border-radius: var(--radius-sm);
+  padding: 0.95rem 1.15rem;
+  margin: 1rem 0;
+  background: linear-gradient(135deg, rgba(19, 52, 92, 0.08), rgba(255, 255, 255, 0.65));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(19, 52, 92, 0.22);
+  border-left: 4px solid var(--navy-800);
+  color: var(--navy-950);
+}
+
+.map-embed {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid rgba(19, 52, 92, 0.18);
+  box-shadow: 0 8px 20px -8px rgba(11, 31, 56, 0.16);
+}
+
+/* ==========================================================================
+   Scroll-Driven Floating Motion (Up & Down During Scroll)
+   Uses independent `translate` so hover `transform` combines seamlessly!
+   ========================================================================== */
+@supports (animation-timeline: view()) {
+  @keyframes liquid-scroll-float {
+    0% {
+      translate: 0 24px;
+      opacity: 0.88;
+    }
+    22% {
+      translate: 0 0;
+      opacity: 1;
+    }
+    78% {
+      translate: 0 0;
+      opacity: 1;
+    }
+    100% {
+      translate: 0 -18px;
+      opacity: 0.92;
+    }
+  }
+
+  @keyframes liquid-scroll-float-alt {
+    0% {
+      translate: 0 32px;
+      opacity: 0.85;
+    }
+    25% {
+      translate: 0 0;
+      opacity: 1;
+    }
+    75% {
+      translate: 0 0;
+      opacity: 1;
+    }
+    100% {
+      translate: 0 -22px;
+      opacity: 0.90;
+    }
+  }
+
+  .card,
+  .trust-strip li,
+  .hero-block,
+  .cta-banner {
+    animation: liquid-scroll-float linear both;
+    animation-timeline: view();
+    animation-range: entry 0% exit 100%;
+    will-change: translate, transform;
+  }
+
+  .grid-2 > .card:nth-child(even),
+  .grid-3 > .card:nth-child(3n + 2),
+  .grid-4 > .card:nth-child(even),
+  .trust-strip li:nth-child(even) {
+    animation-name: liquid-scroll-float-alt;
+  }
+
+  .modal .card {
+    animation: none;
+    translate: none;
+  }
+}
+
+/* ==========================================================================
+   Interactive Liquid Glass Buttons & Tabs
+   ========================================================================== */
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.56rem 1.1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.84) 0%,
+    rgba(232, 241, 249, 0.70) 100%
+  );
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: var(--navy-800);
+  font: inherit;
+  font-size: 0.91rem;
+  font-weight: 620;
+  text-decoration: none;
+  cursor: pointer;
+  overflow: hidden;
+  box-shadow:
+    0 4px 14px -4px rgba(19, 52, 92, 0.16),
+    inset 0 1px 1px rgba(255, 255, 255, 0.96);
+  transition:
+    transform 0.26s var(--ease-liquid),
+    box-shadow 0.26s var(--ease-liquid),
+    background 0.26s var(--ease-liquid),
+    border-color 0.26s var(--ease-liquid),
+    color 0.26s var(--ease-liquid);
+}
+
+.btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 80%;
+  height: 100%;
+  background: linear-gradient(110deg, transparent, rgba(255, 255, 255, 0.52), transparent);
+  transition: left 0.55s var(--ease-liquid);
+  pointer-events: none;
+}
+
+.btn:hover:not([disabled]) {
+  transform: translateY(-2px) scale(1.028);
+  color: var(--navy-950);
+  border-color: rgba(22, 156, 122, 0.56);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.96) 0%,
+    rgba(225, 246, 239, 0.84) 100%
+  );
+  box-shadow:
+    0 10px 24px -6px rgba(19, 52, 92, 0.24),
+    0 0 18px rgba(56, 211, 159, 0.34),
+    inset 0 1px 1px #fff;
+}
+
+.btn:hover:not([disabled])::after {
+  left: 140%;
+}
+
+.btn:active:not([disabled]) {
+  transform: translateY(0) scale(0.99);
+}
+
+.btn[disabled] {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Primary Corporate Navy Buttons & Active Filter Tabs */
+.btn-primary,
+.tab-bar .btn.active-tab {
+  color: #f6fbff;
+  border-color: rgba(255, 255, 255, 0.35);
+  background: linear-gradient(135deg, var(--navy-700) 0%, var(--navy-800) 60%, var(--navy-950) 100%);
+  box-shadow:
+    0 8px 20px -6px rgba(19, 52, 92, 0.48),
+    inset 0 1px 1px rgba(255, 255, 255, 0.38);
+}
+
+.btn-primary:hover:not([disabled]),
+.tab-bar .btn.active-tab:hover {
+  color: #ffffff;
+  border-color: rgba(56, 211, 159, 0.65);
+  background: linear-gradient(135deg, #245b96 0%, var(--navy-700) 58%, var(--navy-800) 100%);
+  box-shadow:
+    0 12px 28px -6px rgba(19, 52, 92, 0.52),
+    0 0 22px rgba(56, 211, 159, 0.38),
+    inset 0 1px 1px rgba(255, 255, 255, 0.45);
+}
+
+/* WhatsApp Accent Button */
+.btn-whatsapp {
+  color: #f5fff9;
+  border-color: rgba(255, 255, 255, 0.38);
+  background: linear-gradient(135deg, var(--whatsapp-green), var(--whatsapp-deep));
+  box-shadow: 0 8px 18px -6px rgba(18, 125, 68, 0.46);
+}
+
+.btn-whatsapp:hover:not([disabled]) {
+  color: #ffffff;
+  border-color: rgba(145, 245, 198, 0.72);
+  background: linear-gradient(135deg, #1fb364, var(--whatsapp-green));
+  box-shadow:
+    0 12px 24px -6px rgba(18, 125, 68, 0.52),
+    0 0 20px rgba(56, 211, 159, 0.45);
+}
+
+.cta-group,
+.tab-bar,
+.filter-bar,
+.inline-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+}
+
+.tab-bar {
+  margin: 1.25rem 0;
+  padding: 0.45rem;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.42);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  width: fit-content;
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ==========================================================================
+   Filter Bar, Forms & Tables
+   ========================================================================== */
+.filter-bar {
+  padding: 0.9rem 1.15rem;
+  margin-bottom: 1.15rem;
+  border-radius: var(--radius-md);
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-glass);
+}
+
+.filter-bar label {
+  font-size: 0.88rem;
+  font-weight: 620;
+  color: var(--navy-800);
+}
+
+.filter-bar input,
+.filter-bar select {
+  flex: 1 1 220px;
+}
+
+.quote-layout {
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.85fr);
+  align-items: start;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  font-size: 0.89rem;
+  font-weight: 620;
+  color: var(--navy-950);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="search"],
+select,
+textarea {
+  padding: 0.58rem 0.85rem;
+  font: inherit;
+  font-size: 0.94rem;
+  color: var(--navy-950);
+  background: rgba(253, 255, 255, 0.80);
+  border: 1px solid rgba(19, 52, 92, 0.22);
+  border-radius: var(--radius-sm);
+  box-shadow: inset 0 1px 3px rgba(11, 31, 56, 0.06);
+  width: 100%;
+  transition:
+    border-color 0.22s var(--ease-liquid),
+    box-shadow 0.22s var(--ease-liquid),
+    background-color 0.22s var(--ease-liquid);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.96);
+  border-color: var(--green-accent);
+  box-shadow:
+    0 0 0 4px rgba(22, 156, 122, 0.16),
+    0 4px 12px rgba(19, 52, 92, 0.10);
+}
+
+.feedback-msg {
+  min-height: 1.35rem;
+  margin-top: 0.7rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+}
+
+.feedback-msg:not(:empty) {
+  padding: 0.65rem 0.9rem;
+}
+
+.feedback-msg[data-state="error"] {
+  color: var(--status-error-ink);
+  background: var(--status-error-bg);
+  border: 1px solid rgba(196, 58, 80, 0.28);
+}
+
+.feedback-msg[data-state="success"] {
+  color: var(--status-success-ink);
+  background: var(--status-success-bg);
+  border: 1px solid rgba(22, 156, 122, 0.30);
+}
+
+.small-text,
+.muted-text {
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+}
+
+/* Technical Spec Tables inside Product Modal */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(19, 52, 92, 0.15);
+  background: rgba(253, 255, 255, 0.56);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.7rem 0.85rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(19, 52, 92, 0.11);
+}
+
+th {
+  width: 34%;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--navy-800);
+  background: rgba(19, 52, 92, 0.06);
+}
+
+tbody tr:last-child th,
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ==========================================================================
+   Liquid Glass Modals & Project Lightbox
+   ========================================================================== */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(11, 31, 56, 0.44);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  z-index: 1000;
+  animation: fade-in 0.24s var(--ease-liquid);
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-box {
+  background: var(--glass-bg-strong);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.90);
+  border-radius: var(--radius-lg);
+  box-shadow:
+    0 28px 65px -16px rgba(11, 31, 56, 0.36),
+    0 0 32px rgba(56, 211, 159, 0.18),
+    inset 0 1.5px 2px #fff;
+  width: min(820px, 100%);
+  max-height: 88vh;
+  overflow-y: auto;
+  padding: 1.75rem;
+  position: relative;
+  animation: modal-pop 0.3s var(--ease-liquid);
+}
+
+@keyframes modal-pop {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  font-size: 1.35rem;
+  line-height: 1;
+  color: var(--navy-950);
+  border: 1px solid rgba(19, 52, 92, 0.22);
+  background: rgba(255, 255, 255, 0.80);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition:
+    transform 0.25s var(--ease-liquid),
+    background-color 0.25s var(--ease-liquid),
+    box-shadow 0.25s var(--ease-liquid);
+}
+
+.modal-close:hover {
+  transform: rotate(90deg) scale(1.08);
+  background: var(--navy-800);
+  color: #fff;
+  box-shadow: 0 0 16px rgba(56, 211, 159, 0.42);
+}
+
+.modal-product-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding-right: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.modal-img-wrap {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.72);
+  margin-bottom: 1.1rem;
+}
+
+.modal-img-wrap img {
+  width: 100%;
+  max-height: 340px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.lightbox-box {
+  width: min(920px, 100%);
+}
+
+.lightbox-image {
+  width: 100%;
+  max-height: 62vh;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.82);
+  margin-bottom: 1rem;
+}
+
+/* ==========================================================================
+   Floating WhatsApp Inquiry Pill
+   ========================================================================== */
+.whatsapp-float {
+  position: fixed;
+  right: 1.35rem;
+  bottom: 1.35rem;
+  z-index: 450;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.72rem 1.2rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #f6fff9;
+  background: linear-gradient(135deg, var(--whatsapp-green), var(--whatsapp-deep));
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow:
+    0 12px 28px -6px rgba(18, 125, 68, 0.52),
+    0 0 18px rgba(56, 211, 159, 0.34);
+  transition: transform 0.28s var(--ease-liquid), box-shadow 0.28s var(--ease-liquid);
+}
+
+.whatsapp-float::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #a5ffcf;
+  box-shadow: 0 0 8px #a5ffcf;
+}
+
+.whatsapp-float:hover {
+  color: #ffffff;
+  transform: translateY(-3px) scale(1.04);
+  box-shadow:
+    0 16px 32px -6px rgba(18, 125, 68, 0.6),
+    0 0 26px rgba(56, 211, 159, 0.52);
+}
+
+/* ==========================================================================
+   Liquid Glass Corporate Footer
+   ========================================================================== */
+.site-footer {
+  margin-top: 3rem;
+  padding: 2.5rem 0 1.5rem;
+  background: linear-gradient(
+    180deg,
+    rgba(246, 250, 254, 0.68) 0%,
+    rgba(222, 234, 245, 0.84) 100%
+  );
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border-top: 1px solid rgba(255, 255, 255, 0.86);
+  box-shadow: inset 0 1px 0 rgba(19, 52, 92, 0.08);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 2rem;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 0.75rem;
+}
+
+.footer-brand h3 {
+  margin-bottom: 0;
+}
+
+.footer-logo {
+  height: 40px;
+  width: auto;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2px;
+}
+
+.footer-links li {
+  margin-bottom: 0.45rem;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: var(--ink-secondary);
+  font-size: 0.92rem;
+  transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: var(--green-deep);
+  padding-left: 4px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(19, 52, 92, 0.14);
+  margin-top: 1.75rem;
+  padding-top: 1.1rem;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+/* ==========================================================================
+   Responsive Breakpoints & Reduced-Motion Accessibility
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .hero-split,
+  .split-feature,
+  .quote-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-4,
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .mobile-toggle {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .main-nav {
+    display: none;
+    width: 100%;
+    padding-top: 0.5rem;
+  }
+
+  .main-nav.open {
+    display: block;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .header-actions {
+    width: 100%;
+  }
+
+  .hero-media img {
+    height: 240px;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .tab-bar {
+    width: 100%;
+  }
+
+  .whatsapp-float {
+    right: 0.9rem;
+    bottom: 0.9rem;
+    padding: 0.62rem 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Extra Mobile Polish for Small Phones */
+@media (max-width: 540px) {
+  .site-header {
+    padding: 0.5rem 0;
+  }
+
+  .brand-logo {
+    height: 34px;
+  }
+
+  .brand-name {
+    font-size: 0.86rem;
+  }
+
+  .brand-sub {
+    font-size: 0.68rem;
+  }
+
+  /* Keep header action buttons side-by-side and compact */
+  .header-actions .btn {
+    flex: 1 1 0;
+    padding: 0.45rem 0.65rem;
+    font-size: 0.82rem;
+  }
+
+  /* Prevent iOS Safari from auto-zooming when tapping form fields */
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="search"],
+  select,
+  textarea {
+    font-size: 16px;
+  }
+
+  /* Give modals more breathing room on narrow screens */
+  .modal {
+    padding: 0.65rem;
+  }
+
+  .modal-box {
+    padding: 1.15rem;
+    max-height: 92vh;
+  }
+
+  /* Keep footer text clear of the floating WhatsApp button */
+  .site-footer {
+    padding-bottom: 4.5rem;
+  }
+}
+
+/* ==========================================================================
+   Button Symmetry (Hero CTA) & Bottom Alignment (Service Cards)
+   ========================================================================== */
+
+/* 1. Hero 3-Button Symmetry: Full-width Primary CTA on top + 2 equal buttons below */
+.hero-copy .cta-group {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  max-width: 540px;
+}
+
+.hero-copy .cta-group .btn {
+  width: 100%;
+  text-align: center;
+}
+
+.hero-copy .cta-group .btn-primary {
+  grid-column: 1 / -1;
+  padding-top: 0.7rem;
+  padding-bottom: 0.7rem;
+}
+
+/* 2. Align all "Enquire Now" / "Request Service Quote" buttons to the same bottom line */
+.media-card {
+  height: 100%;
+}
+
+.media-card p,
+.media-card ul {
+  margin-bottom: 0.4rem;
+}
+
+.media-card > .service-quote-btn {
+  margin-top: auto;
+  width: 100%;
+}
+
+/* Stack hero buttons cleanly on narrow phones */
+@media (max-width: 540px) {
+  .hero-copy .cta-group {
+    grid-template-columns: 1fr;
+    max-width: 100%;
+  }
+}
+  </style>
+
+  <!-- LocalBusiness SEO Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "GLOBAL MEDITACH PVT. LTD.",
+    "description": "Turnkey healthcare engineering company specializing in Modular Operation Theaters, Critical Care Environments, HVAC, Laminar Air Flow, Clean Rooms, and Medical Gas Pipeline Systems.",
+    "email": "amitchowdhury813@gmail.com",
+    "telephone": "+91 7003329102",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 Narasingha Prasad Dutta Road, LP-97/2/1",
+      "addressLocality": "Kolkata",
+      "addressRegion": "West Bengal",
+      "postalCode": "700036",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ==================== STICKY HEADER & NAVIGATION ==================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" data-route="home" class="brand-link" aria-label="GLOBAL MEDITACH PVT. LTD. Home">
+        <img src="/images/logo.webp" alt="GLOBAL MEDITACH PVT. LTD. Logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-name">GLOBAL MEDITACH PVT. LTD.</span>
+          <span class="brand-sub">HVAC &amp; Health-Tech Engineering</span>
+        </div>
+      </a>
+
+      <button id="mobile-menu-toggle" class="mobile-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+
+      <nav id="primary-nav" class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#home" data-route="home">Home</a></li>
+          <li><a href="#about" data-route="about">About Us</a></li>
+          <li><a href="#services" data-route="services">Services</a></li>
+          <li><a href="#products" data-route="products">Products</a></li>
+          <li><a href="#solutions" data-route="solutions">Hospital Solutions</a></li>
+          <li><a href="#projects" data-route="projects">Projects</a></li>
+          <li><a href="#contact" data-route="contact">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main id="main-content" class="container">
+
+    <!-- ==================== PAGE 1: HOME ==================== -->
+    <section id="page-home" class="page-section">
+      <div class="hero-block hero-split">
+        <div class="hero-copy">
+          <span class="eyebrow-pill">ISO 9001:2015 &amp; CE &bull; NABH &amp; ISO Class 100 Standards</span>
+          <h1>Modular &amp; Seamless Operation Theaters and Turnkey Hospital Infrastructure.</h1>
+          <p>
+            <strong>GLOBAL MEDITACH PVT. LTD.</strong> is a specialized healthcare engineering company delivering
+            bespoke Modular Operation Theaters, Critical Care ICUs, Cath Labs, IVF &amp; Embryology Labs, Clean Rooms,
+            Hospital HVAC, and Medical Gas Pipeline Systems from concept and design to commissioning and after-sales support.
+          </p>
+          <div class="cta-group">
+            <a href="#quote" data-route="quote" class="btn btn-primary">Request a Quote</a>
+            <a href="/Global_Meditach_Brochure.pdf" class="btn" download>Download Company Brochure</a>
+            <a href="#products" data-route="products" class="btn">Explore Product Catalogue</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="/images/hero_ot.webp" alt="Modular and Seamless Operation Theater engineered by Global Meditach Pvt. Ltd.">
+        </div>
+      </div>
+
+      <!-- Engineering Standards & Capabilities Strip -->
+      <section aria-label="Standards and Engineering Highlights" class="section-block">
+        <ul class="grid-4 trust-strip">
+          <li>
+            <strong>ISO 9001:2015 &amp; CE</strong>
+            <span>Quality Management &amp; Conformity</span>
+          </li>
+          <li>
+            <strong>EN, CE, DIN &amp; NABH</strong>
+            <span>ISO Class 100 Clean Room Solutions</span>
+          </li>
+          <li>
+            <strong>In-House Engineering</strong>
+            <span>Design, Project Management &amp; Commissioning</span>
+          </li>
+          <li>
+            <strong>Turnkey Lifecycle</strong>
+            <span>Installation, OT Integration, AMC &amp; CMC</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Company Introduction -->
+      <section class="section-block card split-feature">
+        <div>
+          <span class="section-tag">Who We Are</span>
+          <h2>Precision Bio-Medical &amp; Healthcare Engineering</h2>
+          <p>
+            GLOBAL MEDITACH PVT. LTD. brings together dedicated engineers and technicians specializing in
+            Modular Operating Rooms and critical care environments. With a complete in-house design, project
+            management, and customer support team, we deliver tailored solutions aligned with each hospital's
+            architectural, structural, logistical, and budgetary requirements.
+          </p>
+          <p>
+            Our prefabricated modular systems speed up construction, minimize contamination build-up with
+            jointless antimicrobial finishes, provide long-term durability, and remain flexible for future
+            clinical expansion and straightforward maintenance.
+          </p>
+          <div class="cta-group">
+            <a href="#about" data-route="about" class="btn">More About Us</a>
+            <a href="#solutions" data-route="solutions" class="btn">Hospital Solutions</a>
+          </div>
+        </div>
+        <div class="feature-img-wrap">
+          <img src="/images/about_ot.webp" alt="Prefabricated Modular Operation Theater interior" loading="lazy">
+        </div>
+      </section>
+
+      <!-- Major Services Overview -->
+      <section class="section-block">
+        <div class="section-heading flex-between">
+          <div>
+            <span class="section-tag">Core Capabilities</span>
+            <h2>Major Healthcare Engineering Services</h2>
+          </div>
+          <a href="#services" data-route="services" class="btn">View All Services</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card media-card">
+            <div class="card-img-wrap">
+              <img src="/images/mot_puf.webp" alt="Modular Operation Theater Wall and Ceiling Panels" loading="lazy">
+            </div>
+            <h3>Modular Operation Theaters</h3>
+            <p>Seamless prefabricated EGP Steel, PPGI, SS-304G, Solid Mineral Surface (SMS), and toughened hygiene glass OT suites conforming to NABH and ISO Class 100 standards.</p>
+            <button type="button" class="btn service-quote-btn" data-solution="Modular Operation Theater (MOT)">Enquire Now</button>
+          </article>
+
+          <article class="card media-card">
+            <div class="card-img-wrap">
+              <img src="/images/cath_lab.webp" alt="Modular Cath Lab and Hybrid Operation Theater" loading="lazy">
+            </div>
+            <h3>Cath Lab, Hybrid OT &amp; Critical Care</h3>
+            <p>Turnkey engineering for Cardiac Catheterization Labs, Hybrid OTs, CTVS suites, Modular ICUs, NICUs, Endoscopy Suites, and Clean Isolation Rooms.</p>
+            <button type="button" class="btn service-quote-btn" data-solution="Modular Cath Lab / Hybrid OT">Enquire Now</button>
+          </article>
+
+          <article class="card media-card">
+            <div class="card-img-wrap">
+              <img src="/images/ivf_lab.webp" alt="Modular IVF and Embryology Laboratory" loading="lazy">
+            </div>
+            <h3>Modular IVF &amp; Embryology Labs</h3>
+            <p>Contamination-controlled prefabricated cleanroom enclosures with jointless epoxy sealing and &gt;300 micron antimicrobial coatings for sensitive embryology workflows.</p>
+            <button type="button" class="btn service-quote-btn" data-solution="Modular IVF & Embryology Lab">Enquire Now</button>
+          </article>
+
+          <article class="card media-card">
+            <div class="card-img-wrap">
+              <img src="/images/laminar_airflow.webp" alt="Laminar Air Flow Plenum and Hospital HVAC AHU" loading="lazy">
+            </div>
+            <h3>Hospital HVAC &amp; Laminar Air Flow</h3>
+            <p>Custom AHU ducting, positive-pressure cleanroom HVAC, and ceiling Laminar Air Flow plenums with inbuilt 99.97% at 0.3 micron HEPA filtration and SS-304 diffusers.</p>
+            <button type="button" class="btn service-quote-btn" data-solution="Hospital HVAC & Laminar Air Flow">Enquire Now</button>
+          </article>
+
+          <article class="card media-card">
+            <div class="card-img-wrap">
+              <img src="/images/mgps.webp" alt="Medical Gas Pipeline Systems copper manifold" loading="lazy">
+            </div>
+            <h3>Medical Gas Pipeline Systems (MGPS)</h3>
+            <p>Internal and external medical-grade seamless copper piping with fluxless silver brazing for Oxygen, Vacuum, Compressed Air, Surgical Air, N<sub>2</sub>O, and CO<sub>2</sub>.</p>
+            <button type="button" class="btn service-quote-btn" data-solution="Medical Gas Pipeline Systems (MGPS)">Enquire Now</button>
+          </article>
+
+          <article class="card media-card">
+            <div class="card-img-wrap">
+              <img src="/images/why_us_ot.webp" alt="Hospital Interiors, OT Integration and Clean Rooms" loading="lazy">
+            </div>
+            <h3>Hospital Interiors, OT Integration &amp; AMC</h3>
+            <p>Hospital design consultancy, interior renovations, CSSD departments, electrical distribution panels, medical furniture &amp; equipment, and AMC/CMC support.</p>
+            <button type="button" class="btn service-quote-btn" data-solution="Hospital Design Consultancy / AMC & CMC">Enquire Now</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- CTA Banner -->
+      <section class="section-block cta-banner">
+        <h2>Planning a New Hospital Facility or Upgrading an Operation Theater?</h2>
+        <p>
+          Speak directly with our engineering team for layout consultancy, technical specifications, and turnkey project quotations.
+        </p>
+        <div class="cta-group">
+          <a href="#quote" data-route="quote" class="btn btn-primary">Request a Project Quote</a>
+          <a href="/Global_Meditach_Brochure.pdf" class="btn" download>Download Brochure (PDF)</a>
+          <a href="https://wa.me/917003329102?text=Hello%20Global%20Meditach%20Pvt.%20Ltd.%2C%20I%20would%20like%20to%20discuss%20a%20hospital%20infrastructure%20requirement." target="_blank" rel="noopener" class="btn btn-whatsapp">Chat on WhatsApp</a>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== PAGE 2: ABOUT US ==================== -->
+    <section id="page-about" class="page-section hidden">
+      <span class="section-tag">About GLOBAL MEDITACH PVT. LTD.</span>
+      <h1>Engineering Clean, Reliable Healthcare Environments</h1>
+
+      <div class="card split-feature section-block">
+        <div>
+          <h2>Who We Are</h2>
+          <p>
+            <strong>GLOBAL MEDITACH PVT. LTD.</strong> is a specialized healthcare engineering company focused on
+            Modular Operation Theaters (MOT), Operating Rooms, and Critical Care Environments. Our team of
+            biomedical engineers and technical specialists is committed to delivering detailed, skillfully engineered
+            hospital infrastructure built to international and NABH standards.
+          </p>
+          <p>
+            With an in-house design team, dedicated project management, and responsive customer support, we manage
+            projects end-to-end—from initial architectural consultation and custom engineering through supply,
+            installation, testing, commissioning, and post-handover maintenance.
+          </p>
+        </div>
+        <div class="feature-img-wrap">
+          <img src="/images/about_ot.webp" alt="Global Meditach Modular Operating Room design" loading="lazy">
+        </div>
+      </div>
+
+      <section class="section-block">
+        <h2>Why Hospital Directors, Architects &amp; Engineers Choose Us</h2>
+        <div class="grid-4">
+          <article class="card">
+            <h3>Customer-Centric Approach</h3>
+            <p>Every hospital suite is planned around clinical workflow, infection control, and budget clarity.</p>
+          </article>
+          <article class="card">
+            <h3>Expert in Custom Solutions</h3>
+            <p>In-house design engineering tailored to your exact architectural, structural, and logistical site conditions.</p>
+          </article>
+          <article class="card">
+            <h3>Innovative R&amp;D Team</h3>
+            <p>Modern cleanroom construction integrating smart controls, hermetic sealing, and laminar airflow precision.</p>
+          </article>
+          <article class="card">
+            <h3>Uncompromising Quality</h3>
+            <p>Seamless jointless materials, SS-304 hardware, medical-grade copper piping, and antimicrobial finishes.</p>
+          </article>
+          <article class="card">
+            <h3>Regulatory Compliance</h3>
+            <p>Aligned with EN, CE, DIN, NABH, ISO 9001:2015, and ISO Class 100 cleanroom engineering standards.</p>
+          </article>
+          <article class="card">
+            <h3>Precision &amp; Reliability</h3>
+            <p>Rapid prefabricated construction engineered for durability, easy cleaning, and future facility extension.</p>
+          </article>
+          <article class="card">
+            <h3>Dependable Supply Chain</h3>
+            <p>Coordinated sourcing and manufacturing across cleanroom panels, HVAC units, doors, pendants, and OT gear.</p>
+          </article>
+          <article class="card">
+            <h3>End-to-End Accountability</h3>
+            <p>Single-point turnkey execution covering design, supply, installation, testing, commissioning, and AMC/CMC.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block card split-feature">
+        <div>
+          <h2>Complete NABH Modular OT Architecture</h2>
+          <p>
+            Every component inside our Modular Operation Theater works as a unified sterile ecosystem: PUF-insulated
+            wall panels, Laminar Air Flow plenums with low-level return air risers, conductive vinyl or FRP flooring,
+            hermetically sealed cleanroom doors, ceiling supply pendants, pass boxes, and digital surgeon control panels.
+          </p>
+          <div class="cta-group">
+            <a href="/Global_Meditach_Brochure.pdf" class="btn btn-primary" download>Download Technical Brochure</a>
+            <a href="#quote" data-route="quote" class="btn">Consult Our Engineers</a>
+          </div>
+        </div>
+        <div class="feature-img-wrap">
+          <img src="/images/nabh_diagram.webp" alt="Modular Operation Theatre architecture as per NABH standards" loading="lazy">
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== PAGE 3: SERVICES ==================== -->
+    <section id="page-services" class="page-section hidden">
+      <span class="section-tag">Turnkey Capabilities</span>
+      <h1>Healthcare Engineering Services</h1>
+      <p>
+        From concept and consultancy to testing, commissioning, and AMC/CMC maintenance, GLOBAL MEDITACH PVT. LTD.
+        delivers complete turnkey execution across critical hospital departments.
+      </p>
+
+      <div class="grid-2 section-block">
+        <article class="card media-card">
+          <div class="card-img-wrap">
+            <img src="/images/mot_sms.webp" alt="Turnkey Modular Operation Theater Installation" loading="lazy">
+          </div>
+          <h2>Turnkey Modular Operation Theaters</h2>
+          <p>
+            Complete design, fabrication, installation, and commissioning of Seamless Modular OTs (SS-304G, PPGI,
+            Galvanized EGP, Solid Mineral Surface Corian, and digital-print toughened glass) for General Surgery,
+            Laparoscopy, Orthopedics, and CTVS.
+          </p>
+          <ul>
+            <li>Coved seamless corners and &gt;300 micron anti-bacterial / anti-fungal coatings</li>
+            <li>Integrated OT lights, OT tables, anesthesia machines &amp; surgical pendants</li>
+            <li>Electrical distribution panels, sterile lighting &amp; OT integration</li>
+          </ul>
+          <button type="button" class="btn service-quote-btn" data-solution="Modular Operation Theater (MOT)">Request Service Quote</button>
+        </article>
+
+        <article class="card media-card">
+          <div class="card-img-wrap">
+            <img src="/images/cath_lab.webp" alt="Modular Cath Lab and Hybrid OT" loading="lazy">
+          </div>
+          <h2>Modular Cath Labs, Hybrid OTs &amp; ICUs</h2>
+          <p>
+            Customizable prefabricated suites engineered for interventional cardiology, electrophysiology (EP)
+            studies, Hybrid surgeries, Modular ICUs, NICUs, Endoscopy Suites, and Clean Isolation Rooms.
+          </p>
+          <ul>
+            <li>Radiation-shielded hermetically sealed sliding doors for Cath Labs</li>
+            <li>Modular &amp; continuous Bed Head Panels for ICUs and recovery zones</li>
+            <li>Flexible layouts designed for hospital expansions and new setups</li>
+          </ul>
+          <button type="button" class="btn service-quote-btn" data-solution="Modular Cath Lab / Hybrid OT">Request Service Quote</button>
+        </article>
+
+        <article class="card media-card">
+          <div class="card-img-wrap">
+            <img src="/images/ivf_lab.webp" alt="Modular IVF and Embryology Cleanroom Lab" loading="lazy">
+          </div>
+          <h2>Modular IVF OT &amp; Embryology Rooms</h2>
+          <p>
+            Ultra-clean, low-crevice modular cleanrooms built specifically for IVF Operation Theaters and Embryology
+            Laboratories where strict particulate and microbial control is vital.
+          </p>
+          <ul>
+            <li>Epoxy-sealed, silicon-finished jointless PUF wall &amp; ceiling enclosures</li>
+            <li>Hermetically sealed HPL hinged doors with automatic drop seals</li>
+            <li>Controlled positive-pressure HVAC &amp; pass-through hatches</li>
+          </ul>
+          <button type="button" class="btn service-quote-btn" data-solution="Modular IVF & Embryology Lab">Request Service Quote</button>
+        </article>
+
+        <article class="card media-card">
+          <div class="card-img-wrap">
+            <img src="/images/laminar_airflow.webp" alt="Hospital HVAC and Laminar Air Flow System" loading="lazy">
+          </div>
+          <h2>Hospital HVAC, Clean Rooms &amp; Laminar Air Flow</h2>
+          <p>
+            Precision air handling, ducting, and unidirectional Laminar Air Flow systems engineered to maintain
+            ISO Class 100 cleanroom sterility, controlled temperature/humidity, and positive pressure cascades.
+          </p>
+          <ul>
+            <li>Inbuilt HEPA filters with 99.97% efficiency at 0.3 micron &amp; SS-304 diffusers</li>
+            <li>Low-level return air risers and counterweight Pressure Relief Dampers</li>
+            <li>Complete AHU, outdoor condensing setup, supply/return ducting &amp; testing</li>
+          </ul>
+          <button type="button" class="btn service-quote-btn" data-solution="Hospital HVAC & Laminar Air Flow">Request Service Quote</button>
+        </article>
+
+        <article class="card media-card">
+          <div class="card-img-wrap">
+            <img src="/images/mgps.webp" alt="Medical Gas Pipeline Systems" loading="lazy">
+          </div>
+          <h2>Medical Gas Pipeline Systems (MGPS)</h2>
+          <p>
+            Comprehensive internal and external hospital MGPS installations utilizing phosphorous-deoxidized,
+            non-arsenical seamless medical-grade copper piping joined by fluxless silver brazing.
+          </p>
+          <ul>
+            <li>Oxygen, Vacuum, Compressed Air, Surgical Air, Nitrous Oxide &amp; CO<sub>2</sub> lines</li>
+            <li>Area Service Valve Units (AVSU), Medical Gas Alarms &amp; terminal outlets</li>
+            <li>Seamless connections to Ceiling Supply Pendants &amp; Bed Head Panels</li>
+          </ul>
+          <button type="button" class="btn service-quote-btn" data-solution="Medical Gas Pipeline Systems (MGPS)">Request Service Quote</button>
+        </article>
+
+        <article class="card media-card">
+          <div class="card-img-wrap">
+            <img src="/images/vinyl_flooring.webp" alt="Hospital Interiors, Flooring, CSSD and AMC" loading="lazy">
+          </div>
+          <h2>Hospital Design Consultancy, Interiors, CSSD &amp; AMC/CMC</h2>
+          <p>
+            Holistic hospital engineering consultancy covering interiors, renovations, conductive anti-static flooring,
+            CSSD departments, autoclaves, hospital furniture &amp; equipment, and ongoing Annual/Comprehensive Maintenance Contracts.
+          </p>
+          <ul>
+            <li>2mm conductive PVC vinyl flooring &amp; 6mm seamless conductive FRP flooring</li>
+            <li>CSSD setup, OT trolleys, crash carts, surgical lights, tables &amp; autoclaves</li>
+            <li>Dedicated post-commissioning AMC &amp; CMC lifecycle support</li>
+          </ul>
+          <button type="button" class="btn service-quote-btn" data-solution="Hospital Interiors / CSSD / Clean Rooms">Request Service Quote</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 4: PRODUCTS CATALOGUE ==================== -->
+    <section id="page-products" class="page-section hidden">
+      <div class="flex-between">
+        <div>
+          <span class="section-tag">Product Catalogue</span>
+          <h1>Healthcare Engineering Products &amp; Systems</h1>
+          <p>Explore our complete range of Modular OT systems, cleanroom doors, HVAC plenums, surgical equipment, and MGPS components.</p>
+        </div>
+        <a href="/Global_Meditach_Brochure.pdf" class="btn" download>Download Full PDF Catalogue</a>
+      </div>
+
+      <div class="filter-bar section-block">
+        <label for="product-search">Search:</label>
+        <input type="search" id="product-search" placeholder="Search products, materials, or specs (e.g., HEPA, SS-304, Door, MGPS)...">
+
+        <label for="product-category-filter">Category:</label>
+        <select id="product-category-filter">
+          <option value="All">All Categories</option>
+        </select>
+      </div>
+
+      <p id="product-count" class="muted-text"></p>
+      <div id="products-grid" class="grid-3"></div>
+    </section>
+
+    <!-- ==================== PAGE 5: HOSPITAL SOLUTIONS ==================== -->
+    <section id="page-solutions" class="page-section hidden">
+      <span class="section-tag">End-to-End Clinical Infrastructure</span>
+      <h1>Complete Hospital Engineering Solutions</h1>
+      <p>
+        We deliver turnkey hospital solutions from architectural blueprint to clinical readiness—integrating civil
+        finishes, modular walls, cleanroom HVAC, medical gases, electrical safety, and biomedical equipment into
+        one compliant framework.
+      </p>
+
+      <!-- Turnkey Execution Process -->
+      <section class="section-block">
+        <h2>Our Turnkey Project Execution Process</h2>
+        <ol class="grid-4 process-steps">
+          <li class="card">
+            <span class="step-num">01</span>
+            <h3>Concept &amp; Consultancy</h3>
+            <p>Site evaluation, NABH &amp; cleanroom workflow planning, and custom architectural design aligned with hospital goals.</p>
+          </li>
+          <li class="card">
+            <span class="step-num">02</span>
+            <h3>Engineering &amp; Supply</h3>
+            <p>Precision fabrication of modular panels, doors, laminar plenums, pendants, control panels, and certified MGPS materials.</p>
+          </li>
+          <li class="card">
+            <span class="step-num">03</span>
+            <h3>Installation &amp; Integration</h3>
+            <p>Coordinated on-site execution of wall systems, conductive flooring, HVAC ducting, copper gas lines, and OT equipment.</p>
+          </li>
+          <li class="card">
+            <span class="step-num">04</span>
+            <h3>Testing, Commissioning &amp; AMC</h3>
+            <p>Airflow, pressure, sealing, and gas-line verification followed by responsive after-sales support, AMC, and CMC.</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Clinical Departments Matrix -->
+      <section class="section-block">
+        <h2>Specialized Clinical Zones We Build</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Modular &amp; Seamless OT</h3>
+            <p>General, Orthopedic, Laparoscopy, CTVS, and Hybrid Operation Theaters built to ISO Class 100 and NABH guidelines.</p>
+          </article>
+          <article class="card">
+            <h3>Modular ICU &amp; NICU</h3>
+            <p>Positive/controlled-environment critical care wards with modular Bed Head Panels, MGPS outlets, and hermetic doors.</p>
+          </article>
+          <article class="card">
+            <h3>Cath Lab &amp; Interventional Suites</h3>
+            <p>Spacious prefabricated cardiac catheterization rooms with radiation-shielded sliding doors and seamless wall systems.</p>
+          </article>
+          <article class="card">
+            <h3>IVF OT &amp; Embryology Lab</h3>
+            <p>Jointless, non-porous, antimicrobial laboratory environments engineered to protect delicate embryology procedures.</p>
+          </article>
+          <article class="card">
+            <h3>CSSD &amp; Endoscopy Suites</h3>
+            <p>Dedicated sterile processing departments, autoclaves, pass-through hatch boxes, and specialized endoscopy rooms.</p>
+          </article>
+          <article class="card">
+            <h3>Clean Isolation Rooms &amp; Renovations</h3>
+            <p>Pressure-controlled isolation suites, sterile OT corridors, hospital interior upgrades, and existing OT modernizations.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Complete Scope Checklist -->
+      <section class="section-block card">
+        <h2>Integrated Systems Included in Turnkey Scope</h2>
+        <div class="grid-3">
+          <ul>
+            <li>EGP, PPGI, SS-304G &amp; SMS Corian Wall/Ceiling Panels</li>
+            <li>Digital Print Toughened Hygiene Glass Walls</li>
+            <li>Anti-Static Conductive Vinyl &amp; Seamless FRP Flooring</li>
+            <li>Anti-Bacterial &amp; Anti-Fungal Coatings (&gt;300 Microns)</li>
+            <li>Hermetically Sealed Sliding &amp; Hinged Doors</li>
+            <li>Double-Glazed Sealed View Windows with Motorized Blinds</li>
+          </ul>
+          <ul>
+            <li>Ceiling Laminar Air Flow Plenum (99.97% HEPA)</li>
+            <li>Complete Hospital HVAC, AHU &amp; Ducting</li>
+            <li>Pressure Relief Dampers (PRD) &amp; Return Air Risers</li>
+            <li>Internal &amp; External Medical Gas Pipeline System (MGPS)</li>
+            <li>Modular &amp; Continuous Bed Head Panels (BHP)</li>
+            <li>Single/Double Arm &amp; Fixed Ceiling Supply Pendants</li>
+          </ul>
+          <ul>
+            <li>Touch Screen &amp; Membrane Surgeon Control Panels</li>
+            <li>Shadowless LED Surgical OT Lights &amp; OT Tables</li>
+            <li>Anesthesia Machines, Autoclaves, Trolleys &amp; Crash Carts</li>
+            <li>Electronic Interlocked Pass Boxes with UV Sterilization</li>
+            <li>IP65 Clean Room Lights, LED X-Ray Viewers &amp; Writing Boards</li>
+            <li>SS-304 Surgical Scrub Stations, Storage Units &amp; Electrical Panels</li>
+          </ul>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== PAGE 6: PROJECTS GALLERY ==================== -->
+    <section id="page-projects" class="page-section hidden">
+      <span class="section-tag">Engineering Showcase</span>
+      <h1>Hospital Infrastructure Portfolio &amp; Gallery</h1>
+      <p>
+        Explore our modular healthcare installations, cleanroom systems, HVAC engineering diagrams, and integrated
+        Operation Theater components. Click any image to inspect in full detail.
+      </p>
+
+      <div class="tab-bar gallery-filter-bar" role="group" aria-label="Filter gallery by engineering domain">
+        <button type="button" class="btn gallery-filter-btn active-tab" data-filter="all">All Installations</button>
+        <button type="button" class="btn gallery-filter-btn" data-filter="ot">Modular OTs</button>
+        <button type="button" class="btn gallery-filter-btn" data-filter="specialty">Cath Lab &amp; IVF</button>
+        <button type="button" class="btn gallery-filter-btn" data-filter="hvac">HVAC &amp; Flooring</button>
+        <button type="button" class="btn gallery-filter-btn" data-filter="equipment">Equipment &amp; MGPS</button>
+      </div>
+
+      <div id="projects-gallery" class="grid-3 section-block">
+        <article class="card gallery-card" data-category="ot" data-title="Seamless Modular Operation Theater Suite" data-caption="Complete turnkey Modular OT featuring seamless wall panels, laminar airflow ceiling plenum, shadowless surgical lights, ceiling supply pendants, and conductive flooring." data-img="/images/hero_ot.webp">
+          <div class="card-img-wrap">
+            <img src="/images/hero_ot.webp" alt="Seamless Modular Operation Theater Suite" loading="lazy">
+          </div>
+          <h3>Seamless Modular Operation Theater</h3>
+          <p class="small-text">Turnkey OT suite with pendants, surgical lights &amp; laminar ceiling</p>
+        </article>
+
+        <article class="card gallery-card" data-category="ot" data-title="NABH Compliant Modular OT Architecture" data-caption="Integrated layout illustrating Return Air Risers, Laminar Air Flow Plenum, Surgeon Control Panel, Pass Box, PUF Insulated Panels, Hygiene Glass, Conductive Vinyl Flooring, and Hermetic Doors." data-img="/images/nabh_diagram.webp">
+          <div class="card-img-wrap">
+            <img src="/images/nabh_diagram.webp" alt="NABH Compliant Modular OT Architecture Diagram" loading="lazy">
+          </div>
+          <h3>NABH Modular OT System Layout</h3>
+          <p class="small-text">SS/PPGI Modular OT, sterile corridor &amp; AHU ducting architecture</p>
+        </article>
+
+        <article class="card gallery-card" data-category="ot" data-title="Solid Mineral Surface (SMS) Modular OT" data-caption="12mm homogeneous Solid Mineral Acrylic (Corian) wall cladding on aluminium grid with bacteriostatic curved coving." data-img="/images/mot_sms.webp">
+          <div class="card-img-wrap">
+            <img src="/images/mot_sms.webp" alt="Solid Mineral Surface Modular OT" loading="lazy">
+          </div>
+          <h3>Solid Mineral Surface (SMS) OT</h3>
+          <p class="small-text">Non-porous bacteriostatic 12mm mineral acrylic wall cladding</p>
+        </article>
+
+        <article class="card gallery-card" data-category="ot" data-title="Digital Print Hygiene Glass Modular OT" data-caption="8–12mm toughened glass OT feature walls with soothing high-resolution graphics, twin LED domes, and ceiling supply pendant." data-img="/images/glass_panel.webp">
+          <div class="card-img-wrap">
+            <img src="/images/glass_panel.webp" alt="Toughened Glass Panel with Digital Printing in OT" loading="lazy">
+          </div>
+          <h3>Toughened Hygiene Glass Wall OT</h3>
+          <p class="small-text">High-resolution digital print glass wall for calm surgical spaces</p>
+        </article>
+
+        <article class="card gallery-card" data-category="specialty" data-title="Modular Cath Lab &amp; Hybrid OT Suite" data-caption="Customizable prefabricated cardiac catheterization suite engineered for interventional cardiology and electrophysiology procedures." data-img="/images/cath_lab.webp">
+          <div class="card-img-wrap">
+            <img src="/images/cath_lab.webp" alt="Modular Cath Lab and Hybrid OT" loading="lazy">
+          </div>
+          <h3>Modular Cath Lab &amp; Hybrid OT</h3>
+          <p class="small-text">Prefabricated cardiac catheterization &amp; interventional suite</p>
+        </article>
+
+        <article class="card gallery-card" data-category="specialty" data-title="Modular IVF &amp; Embryology Cleanroom Lab" data-caption="Jointless PUF-insulated panel cleanroom enclosure with hermetic double doors and antimicrobial >300 micron coating." data-img="/images/ivf_lab.webp">
+          <div class="card-img-wrap">
+            <img src="/images/ivf_lab.webp" alt="Modular IVF and Embryology Lab" loading="lazy">
+          </div>
+          <h3>Modular IVF &amp; Embryology Lab</h3>
+          <p class="small-text">Contamination-controlled cleanroom for embryology workflows</p>
+        </article>
+
+        <article class="card gallery-card" data-category="hvac" data-title="Laminar Air-Flow &amp; AHU Engineering Schematic" data-caption="Supply/return ducting layout and terrace AHU section maintaining ISO Class 100 positive room pressurization with 99.97% HEPA filtration." data-img="/images/laminar_airflow.webp">
+          <div class="card-img-wrap">
+            <img src="/images/laminar_airflow.webp" alt="Laminar Air Flow and AHU Section" loading="lazy">
+          </div>
+          <h3>Laminar Air-Flow &amp; AHU HVAC</h3>
+          <p class="small-text">Unidirectional sterile airflow &amp; positive-pressure duct design</p>
+        </article>
+
+        <article class="card gallery-card" data-category="hvac" data-title="Anti-Static Conductive Vinyl Flooring" data-caption="2mm thermally welded conductive PVC flooring over a grounded copper grid with seamless curved flash covings." data-img="/images/vinyl_flooring.webp">
+          <div class="card-img-wrap">
+            <img src="/images/vinyl_flooring.webp" alt="Anti-Static Conductive Vinyl Flooring" loading="lazy">
+          </div>
+          <h3>Conductive Anti-Static Vinyl Flooring</h3>
+          <p class="small-text">2mm seamless thermally welded PVC over copper grounding grid</p>
+        </article>
+
+        <article class="card gallery-card" data-category="hvac" data-title="Conductive Seamless FRP Flooring" data-caption="6mm heavy-duty synthetic Fiber-Glass Reinforced Plastic (FRP) flooring with dual fiberglass layers and pigmented epoxy finish." data-img="/images/frp_flooring.webp">
+          <div class="card-img-wrap">
+            <img src="/images/frp_flooring.webp" alt="Conductive Seamless FRP Flooring" loading="lazy">
+          </div>
+          <h3>6mm Seamless Conductive FRP Flooring</h3>
+          <p class="small-text">Corrosion-resistant heavy-duty OT epoxy &amp; fiberglass floor</p>
+        </article>
+
+        <article class="card gallery-card" data-category="equipment" data-title="Medical Gas Pipeline System (MGPS) Manifold" data-caption="Seamless phosphorous-deoxidized medical-grade copper piping with fluxless silver brazing, gas alarms, and valve assemblies." data-img="/images/mgps.webp">
+          <div class="card-img-wrap">
+            <img src="/images/mgps.webp" alt="Medical Gas Pipeline Systems Copper Manifold" loading="lazy">
+          </div>
+          <h3>Medical Gas Pipeline System (MGPS)</h3>
+          <p class="small-text">Fluxless silver-brazed copper piping, AVSU &amp; gas alarm panels</p>
+        </article>
+
+        <article class="card gallery-card" data-category="equipment" data-title="Smart Touch Screen Surgeon Control Panel" data-caption="Centralized OT console managing clocks, temperature, humidity, differential room pressure, HEPA status, lighting, medical gas alarms, and hands-free intercom." data-img="/images/surgeon_panel.webp">
+          <div class="card-img-wrap">
+            <img src="/images/surgeon_panel.webp" alt="Smart Touch Screen Surgeon Control Panel" loading="lazy">
+          </div>
+          <h3>Smart Touch Surgeon Control Panel</h3>
+          <p class="small-text">Centralized OT environment, lighting, gas alarm &amp; phone control</p>
+        </article>
+
+        <article class="card gallery-card" data-category="equipment" data-title="Shadowless LED Surgical OT Lights" data-caption="100,000–160,000 Lux surgical lighting with 3800–5200K color temperature, 50,000-hour LED life, and laminar-flow-compatible dome geometry." data-img="/images/ot_light.webp">
+          <div class="card-img-wrap">
+            <img src="/images/ot_light.webp" alt="Shadowless LED Surgical OT Light" loading="lazy">
+          </div>
+          <h3>Shadowless LED Surgical OT Lights</h3>
+          <p class="small-text">Single &amp; double dome 100,000–160,000 Lux laminar-ready LEDs</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 7: REQUEST A QUOTE ==================== -->
+    <section id="page-quote" class="page-section hidden">
+      <span class="section-tag">Project &amp; Equipment Quotation</span>
+      <h1>Request a Quote</h1>
+      <p>
+        Share your hospital infrastructure or equipment requirements below. Our biomedical engineering team will
+        prepare a tailored technical proposal and commercial quotation.
+      </p>
+
+      <div class="grid-2 section-block quote-layout">
+        <div class="card">
+          <h2>Hospital &amp; Institutional Quotation Form</h2>
+          <form id="quote-form"><div style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave blank<input type="text" id="hp-quote" tabindex="-1" autocomplete="off"></label></div>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="quote-name">Full Name *</label>
+                <input type="text" id="quote-name" required placeholder="e.g., Dr. / Er. Full Name">
+              </div>
+              <div class="form-group">
+                <label for="quote-designation">Designation / Role</label>
+                <input type="text" id="quote-designation" placeholder="Director / Architect / Biomedical Engineer / Purchase">
+              </div>
+              <div class="form-group">
+                <label for="quote-org">Hospital / Organization Name *</label>
+                <input type="text" id="quote-org" required placeholder="Hospital, Clinic, or Consultancy Name">
+              </div>
+              <div class="form-group">
+                <label for="quote-city">City / Project Location</label>
+                <input type="text" id="quote-city" placeholder="e.g., Kolkata, West Bengal">
+              </div>
+              <div class="form-group">
+                <label for="quote-email">Official Email Address *</label>
+                <input type="email" id="quote-email" required placeholder="name@hospital.com">
+              </div>
+              <div class="form-group">
+                <label for="quote-phone">Phone / WhatsApp Number *</label>
+                <input type="tel" id="quote-phone" required placeholder="+91 XXXXXXXXXX">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="quote-solution">Required Engineering Solution *</label>
+              <select id="quote-solution" required>
+                <option value="">-- Select a Solution --</option>
+                <option value="Modular Operation Theater (MOT)">Modular Operation Theater (MOT)</option>
+                <option value="Modular ICU / NICU">Modular ICU / NICU</option>
+                <option value="Modular Cath Lab / Hybrid OT">Modular Cath Lab / Hybrid OT</option>
+                <option value="Modular IVF & Embryology Lab">Modular IVF &amp; Embryology Lab</option>
+                <option value="Hospital HVAC & Laminar Air Flow">Hospital HVAC &amp; Laminar Air Flow</option>
+                <option value="Medical Gas Pipeline Systems (MGPS)">Medical Gas Pipeline Systems (MGPS)</option>
+                <option value="Hospital Interiors / CSSD / Clean Rooms">Hospital Interiors / CSSD / Clean Rooms</option>
+                <option value="Specific OT Equipment / Components">Specific OT Equipment / Components</option>
+                <option value="Hospital Design Consultancy / AMC & CMC">Hospital Design Consultancy / AMC &amp; CMC</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="quote-product">Specific Product(s) of Interest (Optional)</label>
+              <input type="text" id="quote-product" placeholder="e.g., Surgeon Control Panel, Hermetic Sliding Door, Ceiling Pendant">
+            </div>
+
+            <div class="form-group">
+              <label for="quote-details">Project Scope, Room Dimensions, or Quantities *</label>
+              <textarea id="quote-details" rows="4" required placeholder="Describe number of OTs/beds, target timeline, NABH requirements, or specific technical needs..."></textarea>
+            </div>
+
+            <div class="cta-group">
+              <button type="submit" id="quote-submit-btn" class="btn btn-primary">Submit Quote Request</button>
+              <a href="https://wa.me/917003329102?text=Hello%20Global%20Meditach%20Pvt.%20Ltd.%2C%20I%20would%20like%20to%20request%20a%20project%20quotation." target="_blank" rel="noopener" class="btn btn-whatsapp">Send via WhatsApp</a>
+            </div>
+            <p id="quote-feedback" class="feedback-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <aside class="card">
+          <h2>Direct Engineering Desk</h2>
+          <p>Prefer to discuss architectural drawings, tender specifications, or urgent turnkey schedules directly?</p>
+          <p><strong>Contact Person:</strong> Amit Chowdhury</p>
+          <p><strong>Phone / WhatsApp:</strong> <a href="tel:7003329102">+91 7003329102</a></p>
+          <p><strong>Email:</strong> <a href="mailto:amitchowdhury813@gmail.com">amitchowdhury813@gmail.com</a></p>
+          <p><strong>Registered Office:</strong><br>9 Narasingha Prasad Dutta Road, LP-97/2/1, Kolkata - 700036</p>
+
+          <hr>
+          <h3>Download Company Brochure</h3>
+          <p class="small-text">Get our complete 20-page PDF technical overview covering Modular OTs, HVAC, MGPS, and cleanroom equipment.</p>
+          <a href="/Global_Meditach_Brochure.pdf" class="btn btn-primary" download>Download Brochure (PDF)</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 8: CONTACT US ==================== -->
+    <section id="page-contact" class="page-section hidden">
+      <span class="section-tag">Get In Touch</span>
+      <h1>Contact GLOBAL MEDITACH PVT. LTD.</h1>
+
+      <div class="grid-2 section-block">
+        <div class="card">
+          <h2>Registered Office &amp; Direct Contact</h2>
+          <address>
+            <strong>GLOBAL MEDITACH PVT. LTD.</strong><br>
+            9 Narasingha Prasad Dutta Road, LP-97/2/1,<br>
+            Kolkata – 700036, West Bengal, India
+          </address>
+          <p><strong>Contact Person:</strong> Amit Chowdhury</p>
+          <p><strong>Phone:</strong> <a href="tel:7003329102">+91 7003329102</a></p>
+          <p><strong>Email:</strong> <a href="mailto:amitchowdhury813@gmail.com">amitchowdhury813@gmail.com</a></p>
+
+          <div class="cta-group section-block">
+            <a href="https://wa.me/917003329102?text=Hello%20Global%20Meditach%20Pvt.%20Ltd.%2C%20I%20have%20an%20inquiry%20regarding%20your%20hospital%20engineering%20solutions." target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp Inquiry</a>
+            <a href="tel:7003329102" class="btn">Call Now</a>
+            <a href="/Global_Meditach_Brochure.pdf" class="btn" download>Download Brochure</a>
+          </div>
+
+          <div class="map-embed section-block">
+            <iframe
+              title="GLOBAL MEDITACH PVT. LTD. Registered Office Location"
+              src="https://www.google.com/maps?q=9+Narasingha+Prasad+Dutta+Road+Kolkata+700036&output=embed"
+              width="100%"
+              height="250"
+              style="border: 0; display: block;"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Send an Inquiry</h2>
+          <p>Have a question for our design, procurement, or project execution team? Write to us below.</p>
+          <form id="contact-form"><div style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave blank<input type="text" id="hp-contact" tabindex="-1" autocomplete="off"></label></div>
+            <div class="form-group">
+              <label for="contact-name">Full Name *</label>
+              <input type="text" id="contact-name" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Address *</label>
+              <input type="email" id="contact-email" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-phone">Phone Number</label>
+              <input type="tel" id="contact-phone">
+            </div>
+            <div class="form-group">
+              <label for="contact-org">Hospital / Company Name</label>
+              <input type="text" id="contact-org">
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" placeholder="e.g., Modular OT Consultation, MGPS Inquiry">
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message *</label>
+              <textarea id="contact-message" rows="4" required></textarea>
+            </div>
+            <button type="submit" id="contact-submit-btn" class="btn btn-primary">Send Message</button>
+            <p id="contact-feedback" class="feedback-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== MODALS ==================== -->
+  <!-- Product Detail Modal -->
+  <div id="product-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="product-modal-title">
+    <div class="modal-box">
+      <button type="button" id="close-product-modal" class="modal-close" aria-label="Close product details">&times;</button>
+      <div id="modal-product-content"></div>
+    </div>
+  </div>
+
+  <!-- Project Gallery Lightbox Modal -->
+  <div id="lightbox-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="modal-box lightbox-box">
+      <button type="button" id="close-lightbox-modal" class="modal-close" aria-label="Close image preview">&times;</button>
+      <img id="lightbox-img" alt="" class="lightbox-image">
+      <h2 id="lightbox-title"></h2>
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Inquiry Button -->
+  <a
+    href="https://wa.me/917003329102?text=Hello%20Global%20Meditach%20Pvt.%20Ltd.%2C%20I%20would%20like%20to%20enquire%20about%20your%20healthcare%20engineering%20solutions."
+    target="_blank"
+    rel="noopener"
+    class="whatsapp-float"
+    aria-label="Chat with Global Meditach Pvt. Ltd. on WhatsApp"
+  >
+    WhatsApp Us
+  </a>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="/images/logo.webp" alt="GLOBAL MEDITACH PVT. LTD. Logo" class="footer-logo">
+          <h3>GLOBAL MEDITACH PVT. LTD.</h3>
+        </div>
+        <p class="small-text">ISO 9001:2015 &amp; CE &bull; Modular Operation Theaters, Critical Care, HVAC &amp; MGPS.</p>
+        <p class="small-text">9 Narasingha Prasad Dutta Road, LP-97/2/1, Kolkata - 700036</p>
+        <p class="small-text">
+          <strong>Amit Chowdhury</strong> |
+          <a href="tel:7003329102">+91 7003329102</a> |
+          <a href="mailto:amitchowdhury813@gmail.com">amitchowdhury813@gmail.com</a>
+        </p>
+      </div>
+
+      <div>
+        <h3>Company &amp; Solutions</h3>
+        <ul class="footer-links">
+          <li><a href="#home" data-route="home">Home</a></li>
+          <li><a href="#about" data-route="about">About Us</a></li>
+          <li><a href="#services" data-route="services">Engineering Services</a></li>
+          <li><a href="#solutions" data-route="solutions">Hospital Solutions</a></li>
+          <li><a href="#projects" data-route="projects">Projects Gallery</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Resources &amp; Inquiries</h3>
+        <ul class="footer-links">
+          <li><a href="#products" data-route="products">Product Catalogue</a></li>
+          <li><a href="#quote" data-route="quote">Request a Quote</a></li>
+          <li><a href="/Global_Meditach_Brochure.pdf" download>Download Company Brochure (PDF)</a></li>
+          <li><a href="#contact" data-route="contact">Contact Us</a></li>
+          <li><a href="https://wa.me/917003329102" target="_blank" rel="noopener">WhatsApp Direct Inquiry</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footer-year"></span> GLOBAL MEDITACH PVT. LTD. All rights reserved.</p>
+    </div>
+  <details class="container small-text"><summary>Image credits</summary><ul><li>hero ot: inkknife_2000, CC BY-SA 2.0 &ndash; <a href="https://www.flickr.com/photos/23155134@N06/32249453114" target="_blank" rel="noopener nofollow">source</a></li><li>about ot: Keeve, CC BY-SA 4.0 &ndash; <a href="https://commons.wikimedia.org/w/index.php?curid=62591471" target="_blank" rel="noopener nofollow">source</a></li><li>why us ot: Basile Morin, CC BY-SA 4.0 &ndash; <a href="https://commons.wikimedia.org/w/index.php?curid=138251213" target="_blank" rel="noopener nofollow">source</a></li><li>mot puf: Dr.jayesh amin, CC BY-SA 3.0 &ndash; <a href="https://commons.wikimedia.org/wiki/File:Laparoscopic_operating_theatre.jpg" target="_blank" rel="noopener nofollow">source</a></li><li>mot sms: Keeve, CC BY-SA 4.0 &ndash; <a href="https://commons.wikimedia.org/wiki/File:Moderner_Operationssaal_2017.jpg" target="_blank" rel="noopener nofollow">source</a></li><li>glass panel: Pfree2014, CC0 &ndash; <a href="https://commons.wikimedia.org/wiki/File:Hybrid_operating_theatre_gemelli_rome.jpg" target="_blank" rel="noopener nofollow">source</a></li><li>ivf lab: Galina Fomina, CC BY 4.0 &ndash; <a href="https://commons.wikimedia.org/wiki/File:IVF_laboratory.jpg" target="_blank" rel="noopener nofollow">source</a></li><li>cath lab: Jilly713, CC BY-SA 4.0 &ndash; <a href="https://commons.wikimedia.org/wiki/File:%EC%B0%BD%EC%9B%90%ED%8C%8C%ED%8B%B0%EB%A7%88%EB%B3%91%EC%9B%90_%ED%98%88%EA%B4%80%EC%A1%B0%EC%98%81%EC%8B%A4.jpg" target="_blank" rel="noopener nofollow">source</a></li><li>laminar airflow: Hardcast65, CC BY 2.0 &ndash; <a href="https://www.flickr.com/photos/66958833@N05/20125228095" target="_blank" rel="noopener nofollow">source</a></li><li>vinyl flooring: Teemu008, CC BY-SA 2.0 &ndash; <a href="https://www.flickr.com/photos/43943756@N07/7833883594" target="_blank" rel="noopener nofollow">source</a></li><li>surgeon panel: Rosenfeld Media, CC BY 2.0 &ndash; <a href="https://www.flickr.com/photos/9411449@N05/25067762394" target="_blank" rel="noopener nofollow">source</a></li><li>hinged door: woody1778a, CC BY-SA 2.0 &ndash; <a href="https://www.flickr.com/photos/9816248@N03/8635640449" target="_blank" rel="noopener nofollow">source</a></li><li>pendant: DiverDave, CC BY-SA 3.0 &ndash; <a href="https://commons.wikimedia.org/w/index.php?curid=15298557" target="_blank" rel="noopener nofollow">source</a></li><li>prd damper: Wikimedia Contributor, CC BY 2.5 &ndash; <a href="https://commons.wikimedia.org/wiki/File:Zone_Damper_1.jpg" target="_blank" rel="noopener nofollow">source</a></li><li>cleanroom light: Ken Lund, CC BY-SA 2.0 &ndash; <a href="https://www.flickr.com/photos/75683070@N00/4207676134" target="_blank" rel="noopener nofollow">source</a></li><li>ot light: North Coast Outfitters, Ltd., CC BY 2.0 &ndash; <a href="https://www.flickr.com/photos/68335136@N07/7160829683" target="_blank" rel="noopener nofollow">source</a></li><li>mgps: File:BeaconMedaes oxygen, vacuum, and medical air medical gas supply outlets on , WTFPL &ndash; <a href="https://commons.wikimedia.org/wiki/File:BeaconMedaes_oxygen,_vacuum,_and_medical_air_medical_gas_supply_outlets_on_a_ceiling_at_Campbell_County_Memorial_Hospital_in_Gillette,_Wyoming.jpg" target="_blank" rel="noopener nofollow">source</a></li><li>bed head panel: lydia_shiningbrightly, CC BY 2.0 &ndash; <a href="https://www.flickr.com/photos/31917220@N07/5922817362" target="_blank" rel="noopener nofollow">source</a></li></ul></details>
+</footer>
+
+  <script>
+(function () {
+  "use strict";
+  const PRODUCTS = [{"id": 1, "slug": "mot-wall-ceiling-puf-panels", "name": "MOT Wall & Ceiling PUF Panels", "category": "Modular Wall & Ceiling Systems", "image": "/images/mot_puf.webp", "short_desc": "Prefabricated Galvanized EGP, PPGI, or SS-304G seamless wall and ceiling panels engineered for sterile operation theaters.", "full_desc": "Pre-fabricated seamless Operation Theater panel systems available in Galvanized EGP Steel, Pre-Painted & Pre-Laminated Galvanized Iron (PPGI), or SS-304G Stainless Steel sheets. Panels are PUF foam filled or reinforced with 9mm/12mm gypsum boards and grouted onto finished masonry walls to minimize crevices and gaps. All joints are filled with metallic epoxy filler, sanded flush, and sealed with silicon for a completely jointless finish.", "specs": {"Sheet Options": "Galvanized EGP Steel, PPGI, or SS-304G Stainless Steel (0.6 – 1.0 mm thickness)", "Core Construction": "PUF Foam filled or reinforced with 9mm / 12mm gypsum boards", "Corner Design": "Flush finish with coved corners for easy cleaning", "Joint Sealing": "Metallic epoxy filler sanded flush & site-applied silicon sealant", "Surface Coating": "Anti-bacterial, anti-microbial & anti-fungal coating (>300 microns) in RAL colors"}}, {"id": 2, "slug": "mot-wall-panels-solid-mineral-surface", "name": "MOT Wall Panels – Solid Mineral Surface (SMS)", "category": "Modular Wall & Ceiling Systems", "image": "/images/mot_sms.webp", "short_desc": "Non-toxic, non-porous 12mm homogeneous Solid Mineral Acrylic (Corian) wall cladding with bacteriostatic seamless coving.", "full_desc": "Constructed from non-toxic homogeneous Solid Mineral Surface (Natural Mineral Acrylic) specifically suited for clean and surgical spaces. The 12mm thick cladding is mounted on a robust aluminium grid support, delivering a scratch-resistant, chemical-resistant, and bacteriostatic wall surface that withstands repeated hospital disinfection without degradation. Scratches or stains can be restored on-site by sanding and buffing with minimal downtime.", "specs": {"Material": "12mm Solid Mineral Surface (Natural Mineral Acrylic / Corian sheet)", "Back Support Grid": "25mm × 50mm × 2mm Aluminium Grid Support", "Surface Properties": "Seamless, non-porous, scratch-resistant, chemical-resistant & bacteriostatic", "Maintenance": "Reconditionable via sanding and buffing with minimal downtime", "Hygiene Design": "Curved corners and overlapping wall-floor-ceiling coving"}}, {"id": 3, "slug": "toughened-glass-panels-digital-printing", "name": "Toughened Glass Panels with Digital Printing", "category": "Modular Wall & Ceiling Systems", "image": "/images/glass_panel.webp", "short_desc": "8mm, 10mm, and 12mm toughened architectural OT wall glass panels featuring high-resolution soothing digital graphics.", "full_desc": "Toughened glass wall panels with high-resolution digital graphic printing designed to create calm, visually soothing surgical environments inside modern Operation Theaters. Supported by a continuously updated library of high-resolution digital artwork.", "specs": {"Glass Thickness": "8 mm, 10 mm, or 12 mm Toughened Glass", "Graphic Finish": "High-resolution digital printing from an updated image library", "Application": "Operation Theater hygienic feature walls"}}, {"id": 4, "slug": "modular-ivf-embryology-lab", "name": "Modular IVF & Embryology Lab Systems", "category": "Turnkey Critical Care Suites", "image": "/images/ivf_lab.webp", "short_desc": "Precision-sealed prefabricated cleanroom enclosures tailored for IVF operating rooms and embryology laboratories.", "full_desc": "Modular IVF & Embryology Lab panel systems built with Galvanized EGP or PPGI steel sheets and PUF foam insulation. Installed with flush coved corners, epoxy-filled seamless joints, and specialized anti-microbial coatings to neutralize contamination buildup in sensitive embryology environments.", "specs": {"Panel Material": "Galvanized EGP Steel or PPGI Sheets (0.6 – 1.0 mm thickness)", "Insulation": "PUF Foam filled panels grouted on plastered masonry walls", "Joint Finish": "Metallic epoxy filled, sanded flush & silicon sealed", "Coating": "Anti-bacterial, anti-microbial & anti-fungal (>300 microns) in RAL shades"}}, {"id": 5, "slug": "modular-cath-lab-hybrid-ot", "name": "Modular Cath Lab & Hybrid OT", "category": "Turnkey Critical Care Suites", "image": "/images/cath_lab.webp", "short_desc": "Customizable prefabricated cardiac catheterization suites and Hybrid OTs for interventional cardiology and EP studies.", "full_desc": "Pre-fabricated, customizable Modular Cath Lab and Hybrid OT suites providing spacious, seamless integration for advanced cardiac diagnostics, interventional procedures, and electrophysiology (EP) studies. Engineered with PUF-insulated EGP/PPGI steel panel systems, coved corners, and >300 micron anti-microbial surface coatings.", "specs": {"Clinical Scope": "Diagnostics, cardiac interventions, electrophysiology (EP) & Hybrid surgeries", "Panel Construction": "Galvanized EGP Steel or PPGI Sheets (0.6 – 1.0 mm), PUF Foam filled", "Finish": "Jointless metallic epoxy & silicon sealed with coved corners", "Surface Coating": "Anti-bacterial, anti-microbial & anti-fungal paint (>300 microns)"}}, {"id": 6, "slug": "laminar-air-flow-systems", "name": "Laminar Air-Flow (LAF) & OT HVAC Systems", "category": "HVAC & Cleanroom Air Systems", "image": "/images/laminar_airflow.webp", "short_desc": "Unidirectional ceiling laminar airflow plenum with inbuilt HEPA filtration (99.97% at 0.3 micron) and SS-304 diffusers.", "full_desc": "Custom-designed Modular OT Laminar Air Flow plenum with gasket ceiling extrusions and fill-in panels to maintain positive room pressurization and block contaminant infiltration from adjacent zones. Provides even unidirectional sterile air wash from ceiling to floor, displacing airborne particulates away from the surgical table toward low-level return risers.", "specs": {"HEPA Filtration": "Inbuilt HEPA filters with 99.97% efficiency at 0.3 micron", "Air Diffusers": "Perforated SS-304 Stainless Steel", "Sealing System": "Gasket ceiling extrusions & fill-in panels for positive pressurization", "Airflow Pattern": "Unidirectional ceiling-to-floor laminar wash with low-level exhaust returns", "Cleanroom Standard": "ISO Class 100 / NABH compliant cleanroom airflow"}}, {"id": 7, "slug": "anti-static-conductive-vinyl-flooring", "name": "Anti-Static & Conductive Vinyl Flooring", "category": "Cleanroom Flooring Systems", "image": "/images/vinyl_flooring.webp", "short_desc": "2mm thermally welded conductive PVC flooring over copper grounding grid with seamless flash covings.", "full_desc": "Continuous-roll 2mm Anti-Static PVC flooring laid over a self-levelled subfloor and conductive copper grounding grid set in liquid epoxy. All seams are thermally welded using color-matched PVC welding rods with curved flash covings. Non-slip, shock- and indentation-resistant, and inert to body fluids, chemicals, and hospital disinfectants.", "specs": {"Thickness": "2 mm homogeneous anti-static conductive PVC", "Grounding": "Conductive copper grid laid underneath in liquid epoxy compound", "Seaming": "Thermal welding with matching PVC welding bars & curved flash coving", "Resistance": "Inert to body fluids, chemicals, disinfectants, scratches & indentation"}}, {"id": 8, "slug": "conductive-seamless-frp-flooring", "name": "Conductive Seamless FRP Flooring", "category": "Cleanroom Flooring Systems", "image": "/images/frp_flooring.webp", "short_desc": "6mm heavy-duty conductive Fiber-Glass Reinforced Plastic (FRP) seamless flooring with integrated corner coving.", "full_desc": "Heavy-duty 6mm thick synthetic seamless Fiber-Glass Reinforced Plastic (FRP) Operation Theater flooring with integral corner coving up to the wall panels. Built over conductive copper strips for low-voltage leakage dissipation, featuring dual fiber-reinforced glass layers and pigmented epoxy topcoats for long-term corrosion resistance and minimal maintenance.", "specs": {"Finished Thickness": "6 mm overall thickness including corner coving", "Conductive Grid": "50 × 0.5 mm wide conductive copper strips for LV leakage", "Layer Build": "Epoxy resin base + 2 × 1mm fiber-reinforced glass sheets + 2 pigmented epoxy topcoats", "Durability": "High structural strength, corrosion-resistant & low maintenance"}}, {"id": 9, "slug": "surgeon-control-panel", "name": "Surgeon Control Panel (Touch Screen & Membrane)", "category": "OT Controls & Sterile Accessories", "image": "/images/surgeon_panel.webp", "short_desc": "Custom-configurable wide-angle Touch Screen and Membrane OT control panels for centralized environmental and gas monitoring.", "full_desc": "Robust, user-friendly Surgeon Control Panels available in both Smart Touch Screen and Membrane configurations with wide viewing angles. Custom-configurable to monitor and control all critical Operation Theater environmental parameters, lighting, medical gas alarms, and communication interfaces from a single sterile flush-mounted console.", "specs": {"Variants": "Smart Touch Screen Control Panel & Membrane Type Control Panel", "Time & Climate": "Digital Day & Elapsed Time Clocks, Temperature, Humidity & Room Pressure Display", "HVAC & Filtration": "AC / AHU On-Off, Hot & Cool Selection, HEPA Filter Status", "Lighting & Safety": "OT & Ceiling Lighting Control, Medical Gas Alarm Monitoring", "Communication": "Hands-Free Phone, Music System with Speaker, Data & Audio-Video Points"}}, {"id": 10, "slug": "hermetically-sealed-sliding-doors", "name": "Hermetically Sealed Sliding Doors", "category": "Hermetic Doors & Windows", "image": "/images/sliding_door.webp", "short_desc": "Automated and manual hermetic OT sliding doors with touch-free sensors, rubber gaskets, and optional radiation-shielded Cath Lab core.", "full_desc": "Engineered to eliminate cross-air contamination and preserve positive room pressure in Operation Theaters. Built with HPL or Stainless Steel door leaves, 300×300mm viewing glass, synthetic rubber hermetic gaskets, and single-piece extruded aluminium guide tracks with imported motorized drive. Operable via touch-free hand sensors, foot plates, or manually during power failures. Lead-lined HPL variants are available for Cath Labs.", "specs": {"Door Leaf": "High Pressure Laminate (HPL) or Stainless Steel with 300 × 300 mm viewing glass", "Drive & Track": "Imported motorized mechanism on extruded aluminium rail with nylon wheels", "Activation": "Touch-free hand sensors, foot plates & manual SS handle override on power failure", "Sealing": "Synthetic rubber perimeter gaskets for hermetic positive-pressure sealing", "Cath Lab Option": "Available with internal radiation-shielding sheet inside HPL core"}}, {"id": 11, "slug": "hermetically-sealed-hinged-doors", "name": "Hermetically Sealed Hinged Doors", "category": "Hermetic Doors & Windows", "image": "/images/hinged_door.webp", "short_desc": "HPL hermetically sealed hinged cleanroom doors with perimeter gaskets and automatic drop seals for OT, ICU, NICU, and IVF suites.", "full_desc": "Hermetically sealed hinged doors crafted in High Pressure Laminate (HPL), specifically designed for Operation Theaters, ICUs, NICUs, and IVF laboratories. Equipped with perimeter sealing gaskets and an automatic bottom drop seal to maintain sterile room isolation.", "specs": {"Material": "High Pressure Laminate (HPL) cleanroom finish", "Sealing Mechanism": "Perimeter sealing gasket with automatic bottom drop seal", "Ideal Applications": "OT, ICU, NICU, IVF Rooms & Clean Isolation Zones"}}, {"id": 12, "slug": "ceiling-supply-pendant", "name": "Ceiling Supply Pendant", "category": "Surgical Equipment & MGPS", "image": "/images/pendant.webp", "short_desc": "Single-arm, double-arm, and fixed 360° movable ceiling pendants integrating medical gases, power, data, and clinical racks.", "full_desc": "Integrated ceiling-mounted supply pendants engineered to ergonomically support surgical, anesthetic, and patient monitoring equipment in Operation Theaters. Constructed from robust powder-coated steel and extruded aluminium to deliver high payload capacity and clutter-free floor clearance.", "specs": {"Configurations": "Single Arm, Double Arm & Fixed Type", "Construction": "Powder-coated Steel & Extruded Aluminium", "Rotation": "Movable up to 360°", "Integrated Utilities": "Medical Gas Outlets, Modular Electrical Sockets & Data Points", "Clinical Mounts": "Infusion Pump Pole, IV Pole & Suction Bracket"}}, {"id": 13, "slug": "ot-storage-units", "name": "OT Storage Units", "category": "OT Controls & Sterile Accessories", "image": "/images/storage_unit.webp", "short_desc": "Flush wall-integrated or standalone OT storage cabinets in EGP steel, Stainless Steel, HPL, and toughened glass.", "full_desc": "Hygienic Operation Theater storage cabinets available either flush-integrated into modular OT walls or as standalone units. Custom-built with configurable shelving and lockable or non-lockable doors to match your OT wall material and workflow.", "specs": {"Mounting": "Flush wall-integrated or standalone", "Material Options": "1.50 mm EGP Zinc-coated steel, Stainless Steel, HPL & Glass", "Configuration": "Customizable dimensions, internal shelving & optional locking"}}, {"id": 14, "slug": "pressure-relief-damper", "name": "Pressure Relief Damper (PRD)", "category": "HVAC & Cleanroom Air Systems", "image": "/images/prd_damper.webp", "short_desc": "Counterweight-balanced SS-304 blade pressure relief dampers preserving positive differential pressure inside OTs.", "full_desc": "Precision-engineered Pressure Relief Dampers installed in Operation Theaters to prevent backflow contamination between clean and adjacent corridors. Features an electrolyzed steel body, SS-304 stainless steel blades, and a calibrated counterweight balancing system that maintains positive room pressure even during door openings.", "specs": {"Body Construction": "Electrolyzed steel plate with epoxy powder coating (BS standard colors)", "Blade Material": "High-grade SS-304 Stainless Steel", "Control Mechanism": "Counterweight balancing system for differential positive pressure", "Function": "Prevents contaminated air ingress between clean and dirty zones"}}, {"id": 15, "slug": "pass-box-hatch-box", "name": "Pass Box / Hatch Box", "category": "OT Controls & Sterile Accessories", "image": "/images/pass_box.webp", "short_desc": "Electronically interlocked dual-door sterile transfer hatch with automatic UV germicidal light and dual-side status indicators.", "full_desc": "Dedicated sterile transfer hatch installed between the Operation Theater and dirty linen / sterile supply corridor. Electronically interlocked dual doors ensure only one door can be opened at a time. Features an integrated UV sterilization lamp that stays active while both doors are closed and automatically switches off if either door opens, plus open/close indicators visible from both sides.", "specs": {"Interlocking": "Electronic two-door interlock (only one door opens at a time)", "Sterilization": "Automatic UV germicidal lamp (on when closed, auto-off when opened)", "Monitoring": "Door open / close status indicators on both sides of the OT wall", "Purpose": "Safe waste removal & sterile material transfer without breaching pressure"}}, {"id": 16, "slug": "led-x-ray-film-viewer", "name": "LED X-Ray Film Viewer", "category": "OT Controls & Sterile Accessories", "image": "/images/xray_viewer.webp", "short_desc": "Flush-mounted extruded aluminium LED X-ray viewing screens available in 1, 2, 3, and 4 film capacities.", "full_desc": "High-luminance LED X-Ray Film Viewer designed to mount completely flush with modular OT wall paneling for seamless hygiene. Built with durable powder-coated extruded aluminium housing and uniform LED backlighting.", "specs": {"Lighting Technology": "LED Viewing Screen", "Film Capacities": "1-Film, 2-Film, 3-Film & 4-Film models", "Mounting": "Flush mounted with OT wall paneling", "Housing": "Powder-coated Extruded Aluminium & Aluminium sheet"}}, {"id": 17, "slug": "writing-list-board", "name": "Magnetic Ceramic Writing List Board", "category": "OT Controls & Sterile Accessories", "image": "/images/writing_board.webp", "short_desc": "Flush-mounted hygienic ceramic magnetic writing boards supporting step-by-step surgical checklist workflows.", "full_desc": "Wall-flush hygienic ceramic writing board with strong magnetic properties, designed for Operation Theaters to display procedural checklists, sponge/instrument counts, and surgical instructions clearly to minimize procedural errors.", "specs": {"Surface Material": "Durable hygienic Ceramic with magnetic properties", "Installation": "Flush mounted to OT wall paneling", "Recommendation": "One unit per Operation Theater room"}}, {"id": 18, "slug": "clean-room-peripheral-lights", "name": "Clean Room / Peripheral Lights (IP65)", "category": "HVAC & Cleanroom Air Systems", "image": "/images/cleanroom_light.webp", "short_desc": "Concealed IP65 dust- and rust-proof cleanroom luminaires in powder-coated aluminium or galvanized steel.", "full_desc": "Concealed recessed Clean Room & Peripheral luminaires engineered to IP65 ingress protection standards for Operation Theaters and sterile zones. Built with dust- and rust-proof pre-treated powder-coated aluminium or galvanized steel enclosures.", "specs": {"Ingress Protection": "IP65 dust-proof & rust-proof cleanroom compliance", "Mounting": "Concealed flush ceiling installation", "Housing": "Pre-treated & powder-coated Aluminium or Galvanized Steel"}}, {"id": 19, "slug": "surgical-scrub-stations", "name": "Surgical Scrub Stations", "category": "OT Controls & Sterile Accessories", "image": "/images/scrub_station.webp", "short_desc": "SS-304 deep anti-splash hands-free surgical scrub sinks in 1, 2, and 3 bay options with IR sensor, elbow, or knee controls.", "full_desc": "Compact, ergonomic Surgical Scrub Stations fabricated from SS-304 stainless steel with deep anti-splash troughs for hygienic pre-OT surgical scrubbing. Available in 1-Bay, 2-Bay, and 3-Bay configurations with front-access removable service panels for convenient water valve maintenance.", "specs": {"Material": "SS-304 Grade Stainless Steel with deep anti-splash trough", "Bay Options": "1-Bay, 2-Bay & 3-Bay configurations", "Operation Modes": "Infrared Sensor (Automated), Elbow (Manual) & Knee (Manual)", "Serviceability": "Front-access removable panel for water valve control"}}, {"id": 20, "slug": "sealed-view-window", "name": "Sealed View Window with Motorized Blinds", "category": "Hermetic Doors & Windows", "image": "/images/view_window.webp", "short_desc": "Double-glazed ≥5mm toughened flush view windows with 90° rotational motorized blinds via wall switch and remote.", "full_desc": "Acoustic and dust-insulated cleanroom view windows engineered to sit flush with modular hospital wall panels. Constructed with double-insulated fixed glazing (minimum 5mm toughened glass) inside powder-coated aluminium frames, housing motorized powder-coated aluminium blinds capable of 90° rotation via wall switch or remote control.", "specs": {"Glazing": "Double-insulated fixed glazing with ≥5 mm toughened glass", "Frame": "Flush-mounted powder-coated Aluminium profile", "Blinds": "90° rotational motorized powder-coated Aluminium strips", "Controls": "Wall-mounted switch & remote control operation"}}, {"id": 21, "slug": "surgical-ot-light", "name": "Surgical OT Light (Single & Double Dome)", "category": "Surgical Equipment & MGPS", "image": "/images/ot_light.webp", "short_desc": "Shadowless LED surgical lighting delivering 100,000–160,000 Lux with 50,000-hour LED life and laminar-flow-friendly domes.", "full_desc": "High-resolution shadowless LED Surgical OT Lights designed for deep surgical cavity illumination under laminar airflow conditions. Features built-in multi-reflector optics, adjustable focus via sterilizable handle, low 60/45W power consumption, and an approximate 50,000-hour LED lifespan.", "specs": {"Light Intensity": "100,000 Lux to 160,000 Lux at 1 meter distance", "Color Temperature": "3800K – 5200K", "Focus & Optics": "Shadowless multi-reflector with sterilizable focus handle", "LED Service Life": "Approx. 50,000 hours", "Power Consumption": "60 / 45 Watts (Low-heat laminar flow compatible)", "Combinations": "Single Dome & Double Dome configurations"}}, {"id": 22, "slug": "medical-gas-pipeline-systems", "name": "Medical Gas Pipeline Systems (MGPS)", "category": "Surgical Equipment & MGPS", "image": "/images/mgps.webp", "short_desc": "Medical-grade seamless copper MGPS with fluxless silver brazing, gas alarms, and Area Service Valve Units.", "full_desc": "End-to-end internal and external Operation Theater Medical Gas Pipeline Systems engineered using phosphorous-deoxidized, non-arsenical seamless medical-grade copper pipes and fittings joined via fluxless silver brazing. Includes complete connections to terminals, wall outlets, ceiling pendants, Medical Gas Alarms, and Area Service Valve Units.", "specs": {"Piping Standard": "Phosphorous-deoxidized, non-arsenical seamless medical-grade copper", "Joining Method": "Fluxless silver brazing", "Gases Supported": "Oxygen, Vacuum, Compressed Air, Surgical Air, Nitrous Oxide & CO2", "Safety & Control": "Medical Gas Alarm Panels, Area Service Valve Units (AVSU) & Terminal Outlets"}}, {"id": 23, "slug": "modular-bed-head-panel", "name": "Modular Bed Head Panel (BHP)", "category": "Surgical Equipment & MGPS", "image": "/images/bed_head_panel.webp", "short_desc": "Powder-coated extruded aluminium modular and continuous Bed Head Panels for ICUs, wards, and recovery rooms.", "full_desc": "Fully modular and continuous Bed Head Panels fabricated from powder-coated extruded aluminium profiles in multiple color options and customized to site conditions. Integrates medical gas outlets, electrical sockets, Nurse Call System (NCS), data points, and clinical mounting rails into a sleek wall unit.", "specs": {"Construction": "Powder-coated Extruded Aluminium profiles (Multi-color options)", "Formats": "Fully Modular & Continuous Bed Head Panel designs", "Utilities": "Medical Gas Outlets, Electrical Sockets, Nurse Call System (NCS) & Data Points", "Accessory Mounts": "Medical Rail for Suction Clamp, Document Basket, IV Pole & Infusion Pump Pole"}}];
+  function localProducts(category, q) {
+    const s = (q || "").trim().toLowerCase();
+    const list = PRODUCTS.filter((p) => {
+      if (category && category !== "All" && p.category !== category) return false;
+      if (!s) return true;
+      return [p.name, p.category, p.short_desc, p.full_desc, ...Object.values(p.specs)].join(" ").toLowerCase().includes(s);
+    });
+    return { products: list, categories: [...new Set(PRODUCTS.map((p) => p.category))].sort() };
+  }
+
+  const WHATSAPP_NUMBER = "917003329102";
+
+  const PAGE_TITLES = {
+    home: "GLOBAL MEDITACH PVT. LTD. – Modular Operation Theater & Healthcare Engineering Solutions",
+    about: "About Us – GLOBAL MEDITACH PVT. LTD.",
+    services: "Healthcare Engineering Services – GLOBAL MEDITACH PVT. LTD.",
+    products: "Product Catalogue – GLOBAL MEDITACH PVT. LTD.",
+    solutions: "Complete Hospital Solutions – GLOBAL MEDITACH PVT. LTD.",
+    projects: "Hospital Infrastructure Portfolio & Gallery – GLOBAL MEDITACH PVT. LTD.",
+    quote: "Request a Quote – GLOBAL MEDITACH PVT. LTD.",
+    contact: "Contact Us – GLOBAL MEDITACH PVT. LTD.",
+  };
+
+  let allProducts = [];
+  let categoriesLoaded = false;
+  let searchDebounce = null;
+
+  // -------------------------------------------------------------------------
+  // Utilities
+  // -------------------------------------------------------------------------
+  function escapeHtml(value) {
+    if (value === null || value === undefined) return "";
+    return String(value)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function buildWhatsAppUrl(message) {
+    return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  }
+
+  async function apiRequest(url, options = {}) {
+    const fetchOpts = { ...options };
+    if (fetchOpts.body && typeof fetchOpts.body === "object") {
+      fetchOpts.headers = {
+        "Content-Type": "application/json",
+        ...(fetchOpts.headers || {}),
+      };
+      fetchOpts.body = JSON.stringify(fetchOpts.body);
+    }
+
+    const res = await fetch(url, fetchOpts);
+    const contentType = res.headers.get("content-type") || "";
+    const payload = contentType.includes("application/json")
+      ? await res.json()
+      : { error: "Unexpected server response." };
+
+    if (!res.ok) {
+      throw new Error(payload.error || "Unable to complete request. Please try again.");
+    }
+    return payload;
+  }
+
+  function setFeedback(elId, message, isError = false) {
+    const el = document.getElementById(elId);
+    if (!el) return;
+    el.textContent = message || "";
+    if (!message) {
+      delete el.dataset.state;
+    } else {
+      el.dataset.state = isError ? "error" : "success";
+    }
+  }
+
+  // -------------------------------------------------------------------------
+  // Modals (Product Details & Project Lightbox)
+  // -------------------------------------------------------------------------
+  function openModal(modalId) {
+    const modal = document.getElementById(modalId);
+    if (!modal) return;
+    modal.classList.remove("hidden");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeModal(modalId) {
+    const modal = document.getElementById(modalId);
+    if (!modal) return;
+    modal.classList.add("hidden");
+    const anyOpen = document.querySelector(".modal:not(.hidden)");
+    if (!anyOpen) {
+      document.body.style.overflow = "";
+    }
+  }
+
+  function closeAllModals() {
+    document.querySelectorAll(".modal").forEach((m) => m.classList.add("hidden"));
+    document.body.style.overflow = "";
+  }
+
+  // -------------------------------------------------------------------------
+  // Hash Routing & Navigation
+  // -------------------------------------------------------------------------
+  function getRouteFromHash() {
+    const raw = (window.location.hash || "#home").replace(/^#/, "").trim().toLowerCase();
+    return PAGE_TITLES[raw] ? raw : "home";
+  }
+
+  function navigateTo(route) {
+    const target = PAGE_TITLES[route] ? route : "home";
+
+    document.querySelectorAll(".page-section").forEach((sec) => {
+      sec.classList.toggle("hidden", sec.id !== `page-${target}`);
+    });
+
+    document.querySelectorAll("[data-route]").forEach((link) => {
+      link.classList.toggle("active-link", link.dataset.route === target);
+    });
+
+    document.title = PAGE_TITLES[target];
+
+    // Collapse mobile menu after navigation
+    const nav = document.getElementById("primary-nav");
+    const toggleBtn = document.getElementById("mobile-menu-toggle");
+    if (nav) nav.classList.remove("open");
+    if (toggleBtn) toggleBtn.setAttribute("aria-expanded", "false");
+
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+
+  // -------------------------------------------------------------------------
+  // Pre-fill Quote Form from Services or Product Cards
+  // -------------------------------------------------------------------------
+  function selectBestSolutionOption(selectEl, hintText) {
+    if (!selectEl || !hintText) return;
+    const options = Array.from(selectEl.options);
+    const normalized = hintText.toLowerCase();
+
+    // 1. Exact value match
+    const exact = options.find((opt) => opt.value.toLowerCase() === normalized);
+    if (exact) {
+      selectEl.value = exact.value;
+      return;
+    }
+
+    // 2. Keyword match for service buttons
+    const keywordMap = [
+      ["cath", "Modular Cath Lab / Hybrid OT"],
+      ["hybrid", "Modular Cath Lab / Hybrid OT"],
+      ["ivf", "Modular IVF & Embryology Lab"],
+      ["embryology", "Modular IVF & Embryology Lab"],
+      ["icu", "Modular ICU / NICU"],
+      ["nicu", "Modular ICU / NICU"],
+      ["hvac", "Hospital HVAC & Laminar Air Flow"],
+      ["laminar", "Hospital HVAC & Laminar Air Flow"],
+      ["mgps", "Medical Gas Pipeline Systems (MGPS)"],
+      ["gas", "Medical Gas Pipeline Systems (MGPS)"],
+      ["interior", "Hospital Interiors / CSSD / Clean Rooms"],
+      ["cssd", "Hospital Interiors / CSSD / Clean Rooms"],
+      ["consultancy", "Hospital Design Consultancy / AMC & CMC"],
+      ["amc", "Hospital Design Consultancy / AMC & CMC"],
+      ["operation theater", "Modular Operation Theater (MOT)"],
+      ["mot", "Modular Operation Theater (MOT)"],
+    ];
+
+    for (const [kw, optValue] of keywordMap) {
+      if (normalized.includes(kw)) {
+        selectEl.value = optValue;
+        return;
+      }
+    }
+
+    selectEl.value = "Specific OT Equipment / Components";
+  }
+
+  function jumpToQuote({ solution = "", product = "" }) {
+    closeAllModals();
+    window.location.hash = "#quote";
+    navigateTo("quote");
+
+    const solSelect = document.getElementById("quote-solution");
+    const prodInput = document.getElementById("quote-product");
+    const nameInput = document.getElementById("quote-name");
+
+    if (solution) selectBestSolutionOption(solSelect, solution);
+    if (prodInput && product) prodInput.value = product;
+    if (nameInput) nameInput.focus();
+  }
+
+  // -------------------------------------------------------------------------
+  // Product Catalogue & Product Specs Modal
+  // -------------------------------------------------------------------------
+  async function loadProducts(category = "All", searchQuery = "") {
+    const grid = document.getElementById("products-grid");
+    const countEl = document.getElementById("product-count");
+    const catSelect = document.getElementById("product-category-filter");
+
+    const params = new URLSearchParams();
+    if (category && category !== "All") params.set("category", category);
+    if (searchQuery.trim()) params.set("q", searchQuery.trim());
+
+    try {
+      const qs = params.toString() ? `?${params.toString()}` : "";
+      const data = localProducts(category, searchQuery);
+      allProducts = data.products || [];
+
+      if (!categoriesLoaded && catSelect && Array.isArray(data.categories)) {
+        const currentVal = catSelect.value || "All";
+        catSelect.innerHTML =
+          `<option value="All">All Categories</option>` +
+          data.categories
+            .map((c) => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`)
+            .join("");
+        catSelect.value = currentVal;
+        categoriesLoaded = true;
+      }
+
+      if (countEl) {
+        countEl.textContent = `Showing ${allProducts.length} product${allProducts.length === 1 ? "" : "s"}.`;
+      }
+
+      renderProductsGrid();
+    } catch (err) {
+      if (grid) {
+        grid.innerHTML = `<p class="notice-box">${escapeHtml(err.message)}</p>`;
+      }
+    }
+  }
+
+  function renderProductsGrid() {
+    const grid = document.getElementById("products-grid");
+    if (!grid) return;
+
+    if (allProducts.length === 0) {
+      grid.innerHTML = `<p class="notice-box">No products matched your filter. Try a different keyword or category.</p>`;
+      return;
+    }
+
+    grid.innerHTML = allProducts
+      .map((p) => {
+        const topSpecs = Object.entries(p.specs || {})
+          .slice(0, 2)
+          .map(
+            ([k, v]) => `<li><strong>${escapeHtml(k)}:</strong> ${escapeHtml(v)}</li>`
+          )
+          .join("");
+
+        return `
+          <article class="card media-card product-card">
+            <div class="card-img-wrap">
+              <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}" loading="lazy">
+            </div>
+            <span class="status-badge">${escapeHtml(p.category)}</span>
+            <h3>${escapeHtml(p.name)}</h3>
+            <p>${escapeHtml(p.short_desc)}</p>
+            <ul class="small-text spec-preview">${topSpecs}</ul>
+            <div class="inline-actions card-footer-actions">
+              <button type="button" class="btn btn-primary view-product-btn" data-slug="${escapeHtml(p.slug)}">
+                View Specifications
+              </button>
+              <button type="button" class="btn product-quote-btn" data-name="${escapeHtml(p.name)}" data-category="${escapeHtml(p.category)}">
+                Request Quote
+              </button>
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+  }
+
+  async function openProductModal(slug) {
+    const contentEl = document.getElementById("modal-product-content");
+    if (!contentEl) return;
+
+    contentEl.innerHTML = "<p>Loading technical specifications...</p>";
+    openModal("product-modal");
+
+    try {
+      let product = allProducts.find((p) => p.slug === slug);
+      if (!product) {
+        product = PRODUCTS.find((p) => p.slug === slug);
+        if (!product) throw new Error("Product not found.");
+      }
+
+      const specRows = Object.entries(product.specs || {})
+        .map(
+          ([k, v]) =>
+            `<tr><th>${escapeHtml(k)}</th><td>${escapeHtml(v)}</td></tr>`
+        )
+        .join("");
+
+      const waUrl = buildWhatsAppUrl(
+        `Hello GLOBAL MEDITACH PVT. LTD., I would like technical specifications and a quote for: ${product.name}.`
+      );
+
+      contentEl.innerHTML = `
+        <div class="modal-product-header">
+          <span class="status-badge">${escapeHtml(product.category)}</span>
+          <h2 id="product-modal-title">${escapeHtml(product.name)}</h2>
+        </div>
+
+        <div class="modal-img-wrap">
+          <img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}">
+        </div>
+
+        <p>${escapeHtml(product.full_desc)}</p>
+
+        <h3>Technical Specifications</h3>
+        <div class="table-wrap">
+          <table>
+            <tbody>${specRows}</tbody>
+          </table>
+        </div>
+
+        <div class="cta-group section-block">
+          <button type="button" class="btn btn-primary" id="modal-quote-btn">
+            Request Quote for This Product
+          </button>
+          <a href="${waUrl}" target="_blank" rel="noopener" class="btn btn-whatsapp">
+            Enquire on WhatsApp
+          </a>
+          <a href="/Global_Meditach_Brochure.pdf" class="btn" download>
+            Download Brochure (PDF)
+          </a>
+        </div>
+      `;
+
+      const modalQuoteBtn = document.getElementById("modal-quote-btn");
+      if (modalQuoteBtn) {
+        modalQuoteBtn.addEventListener("click", () => {
+          jumpToQuote({
+            solution: "Specific OT Equipment / Components",
+            product: product.name,
+          });
+        });
+      }
+    } catch (err) {
+      contentEl.innerHTML = `<p class="notice-box">${escapeHtml(err.message)}</p>`;
+    }
+  }
+
+  function initProductsModule() {
+    const searchInput = document.getElementById("product-search");
+    const catSelect = document.getElementById("product-category-filter");
+    const grid = document.getElementById("products-grid");
+
+    function triggerFilter() {
+      loadProducts(
+        catSelect ? catSelect.value : "All",
+        searchInput ? searchInput.value : ""
+      );
+    }
+
+    if (searchInput) {
+      searchInput.addEventListener("input", () => {
+        clearTimeout(searchDebounce);
+        searchDebounce = setTimeout(triggerFilter, 220);
+      });
+    }
+
+    if (catSelect) {
+      catSelect.addEventListener("change", triggerFilter);
+    }
+
+    if (grid) {
+      grid.addEventListener("click", (e) => {
+        const viewBtn = e.target.closest(".view-product-btn");
+        if (viewBtn) {
+          openProductModal(viewBtn.dataset.slug);
+          return;
+        }
+
+        const quoteBtn = e.target.closest(".product-quote-btn");
+        if (quoteBtn) {
+          jumpToQuote({
+            solution: "Specific OT Equipment / Components",
+            product: quoteBtn.dataset.name || "",
+          });
+        }
+      });
+    }
+  }
+
+  // -------------------------------------------------------------------------
+  // Projects Gallery Filtering & Lightbox
+  // -------------------------------------------------------------------------
+  function initProjectsGallery() {
+    const filterButtons = document.querySelectorAll(".gallery-filter-btn");
+    const cards = document.querySelectorAll(".gallery-card");
+    const gallery = document.getElementById("projects-gallery");
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const filter = btn.dataset.filter || "all";
+        filterButtons.forEach((b) => b.classList.toggle("active-tab", b === btn));
+
+        cards.forEach((card) => {
+          const match = filter === "all" || card.dataset.category === filter;
+          card.classList.toggle("hidden", !match);
+        });
+      });
+    });
+
+    function openCardLightbox(card) {
+      const imgEl = document.getElementById("lightbox-img");
+      const titleEl = document.getElementById("lightbox-title");
+      const captionEl = document.getElementById("lightbox-caption");
+
+      if (imgEl) {
+        imgEl.src = card.dataset.img || "";
+        imgEl.alt = card.dataset.title || "";
+      }
+      if (titleEl) titleEl.textContent = card.dataset.title || "";
+      if (captionEl) captionEl.textContent = card.dataset.caption || "";
+
+      openModal("lightbox-modal");
+    }
+
+    cards.forEach((card) => {
+      card.setAttribute("tabindex", "0");
+      card.setAttribute("role", "button");
+      card.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openCardLightbox(card);
+        }
+      });
+    });
+
+    if (gallery) {
+      gallery.addEventListener("click", (e) => {
+        const card = e.target.closest(".gallery-card");
+        if (card) openCardLightbox(card);
+      });
+    }
+  }
+
+  // -------------------------------------------------------------------------
+  // Quote Request & Contact Forms
+  // -------------------------------------------------------------------------
+  function initForms() {
+    const quoteForm = document.getElementById("quote-form");
+    if (quoteForm) {
+      quoteForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        setFeedback("quote-feedback", "");
+        const submitBtn = document.getElementById("quote-submit-btn");
+        if (submitBtn) submitBtn.disabled = true;
+
+        const payload = {
+          kind: "quote",
+          website: document.getElementById("hp-quote").value,
+          full_name: document.getElementById("quote-name").value.trim(),
+          designation: document.getElementById("quote-designation").value.trim(),
+          organization: document.getElementById("quote-org").value.trim(),
+          city: document.getElementById("quote-city").value.trim(),
+          email: document.getElementById("quote-email").value.trim(),
+          phone: document.getElementById("quote-phone").value.trim(),
+          solution_type: document.getElementById("quote-solution").value,
+          product_interest: document.getElementById("quote-product").value.trim(),
+          details: document.getElementById("quote-details").value.trim(),
+        };
+
+        try {
+          const res = await apiRequest("/api/lead", {
+            method: "POST",
+            body: payload,
+          });
+          setFeedback("quote-feedback", res.message, false);
+          quoteForm.reset();
+        } catch (err) {
+          setFeedback("quote-feedback", err.message, true);
+        } finally {
+          if (submitBtn) submitBtn.disabled = false;
+        }
+      });
+    }
+
+    const contactForm = document.getElementById("contact-form");
+    if (contactForm) {
+      contactForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        setFeedback("contact-feedback", "");
+        const submitBtn = document.getElementById("contact-submit-btn");
+        if (submitBtn) submitBtn.disabled = true;
+
+        const payload = {
+          kind: "contact",
+          website: document.getElementById("hp-contact").value,
+          name: document.getElementById("contact-name").value.trim(),
+          email: document.getElementById("contact-email").value.trim(),
+          phone: document.getElementById("contact-phone").value.trim(),
+          organization: document.getElementById("contact-org").value.trim(),
+          subject: document.getElementById("contact-subject").value.trim(),
+          message: document.getElementById("contact-message").value.trim(),
+        };
+
+        try {
+          const res = await apiRequest("/api/lead", {
+            method: "POST",
+            body: payload,
+          });
+          setFeedback("contact-feedback", res.message, false);
+          contactForm.reset();
+        } catch (err) {
+          setFeedback("contact-feedback", err.message, true);
+        } finally {
+          if (submitBtn) submitBtn.disabled = false;
+        }
+      });
+    }
+
+    // Service "Enquire Now" / "Request Service Quote" buttons
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest(".service-quote-btn");
+      if (!btn) return;
+      jumpToQuote({ solution: btn.dataset.solution || "" });
+    });
+  }
+
+  // -------------------------------------------------------------------------
+  // Global UI Chrome (Mobile Menu, Modals, Year)
+  // -------------------------------------------------------------------------
+  function initChrome() {
+    const toggleBtn = document.getElementById("mobile-menu-toggle");
+    const nav = document.getElementById("primary-nav");
+    if (toggleBtn && nav) {
+      toggleBtn.addEventListener("click", () => {
+        const isOpen = nav.classList.toggle("open");
+        toggleBtn.setAttribute("aria-expanded", String(isOpen));
+      });
+    }
+
+    const closeProductBtn = document.getElementById("close-product-modal");
+    if (closeProductBtn) {
+      closeProductBtn.addEventListener("click", () => closeModal("product-modal"));
+    }
+
+    const closeLightboxBtn = document.getElementById("close-lightbox-modal");
+    if (closeLightboxBtn) {
+      closeLightboxBtn.addEventListener("click", () => closeModal("lightbox-modal"));
+    }
+
+    document.querySelectorAll(".modal").forEach((modal) => {
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) closeModal(modal.id);
+      });
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeAllModals();
+    });
+
+    const yearEl = document.getElementById("footer-year");
+    if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+  }
+
+  // -------------------------------------------------------------------------
+  // Bootstrap
+  // -------------------------------------------------------------------------
+  document.addEventListener("DOMContentLoaded", () => {
+    initChrome();
+    initProductsModule();
+    initProjectsGallery();
+    initForms();
+
+    loadProducts();
+
+    window.addEventListener("hashchange", () => navigateTo(getRouteFromHash()));
+    navigateTo(getRouteFromHash());
+  });
+})();
+</script>
+</body>
+</html>
